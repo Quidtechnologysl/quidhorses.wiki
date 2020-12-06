@@ -1,0 +1,3 @@
+**WhitePaper QuidHorses**
+
+En redacción ...
