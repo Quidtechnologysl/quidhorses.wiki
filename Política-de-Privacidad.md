@@ -15,22 +15,57 @@ Recogida de datos, finalidades, base de legitimación y plazos de conservación:
 	        El plazo de conservación de los datos para esta finalidad será el un año, salvo que sean aplicables otros plazos. 
        b.	Registro de Usuarios: Mediante el registro en el Marketplace, será necesario que el Usuario proporcione sus datos identificativos, 
                 como nombre, apellidos y correo electrónico para la tramitación del registro en el Marketplace y permitir el acceso a las 
-                funcionalidades de su cuenta personal. El registro en Quid permite a los Anunciantes publicar servicios y productos relacionados con [DEFINIR] y a los Particulares contratar los servicios y comprar productos ofrecidos por ellos. Si el servicio es disfrutado por un menor de edad, se deberán consignar sus datos y contar con la autorización de los padres o tutor legal para el tratamiento de los mismos. Así autoriza el Usuario a que las publicaciones, imágenes y comentarios realizados puedan ser utilizados por Quid, para su publicación en la plataforma. 
-	La base jurídica del tratamiento de tales datos se sustenta en el  la ejecución del contrato con el Usuario. 
-	Sus datos serán conservados mientras forme parte de la comunidad y se encuentre registrado, si bien, en caso de publicación de comentarios en Quid, los mismos podrán permanecer inalterados salvo que el usuario los borre o solicite su borrado, salvo que sean aplicables otros plazos.
-c.	Identificación y verificación: Mediante el registro en el Marketplace y el uso de sus funcionalidades, será necesario que el Usuario proporcione sus datos identificativos, de contacto, económicos y profesionales con el objetivo de tramitar un proceso de identificación y verificación de la identidad, titularidad real y origen de fondos previamente al establecimiento de una relación comercial o ejecución de cualquier operación o transacción en el Marketplace.
-	La base jurídica del tratamiento de tales datos se sustenta en una obligación legal de Quid con fines de prevención del blanqueo de capitales y de financiación del terrorismo.
-	El plazo de conservación de los datos para esta finalidad será el de diez años, salvo que sean aplicables otros plazos.
-d.	Compra o Contratación: El Usuario Particular puede contratar o comprar los servicios o productos publicados por los Anunciantes en Quid. Para ello, deberá facilitar sus datos de contacto, y aquellos datos necesarios para tramitar la gestión de la compra y el pedido (lo que incluye su envío a través de empresas transportistas) realizado como datos bancarios o de tarjetas de crédito en el momento en el que se contraten o compren los mismos.
-Para ello, los Particulares deberán completar los pasos requeridos, facilitando los datos necesarios para tramitar la gestión, así como los datos bancarios o de tarjetas de crédito en el momento en el que se contraten o compren los mismos. Los Particulares pueden contratar con los Anunciantes facilitando sus datos directamente a estos, siendo Quid un mero intermediario.
-	En este sentido, el Anunciante será el Responsable del tratamiento de los datos personales de tales destinatarios de los productos y servicios, así como, de la difusión de imágenes en las que aparezcan menores, en su caso, siendo el Anunciante quien deba recabar el consentimiento de los mayores de 14 años o de sus padres o tutores en el caso de menores de 14 años.
-	Quid tratará los datos de las transacciones y acuerdos entre Anunciantes y Particulares con el fin de garantizar el funcionamiento correcto de la intermediación y gestionar las comisiones que se puedan derivar de sus servicios, todo ello como encargado de tratamiento. Por ello, este tratamiento se basa en la ejecución contractual propia de la intermediación entre las partes. 
-	El plazo de conservación de los datos relativos a la contratación o compra será el adecuado para cumplir con las obligaciones contractuales y, en todo caso, hasta cinco años más por gestiones tributarias y para cubrir posibles responsabilidades, salvo que sean aplicables otros plazos.
-e.	Publicación de anuncios: Los Anunciantes pueden publicar distintos servicios y productos en el Marketplace y los Particulares podrán contratar o comprar. Para ello, los Anunciantes deberán completar los pasos requeridos, facilitando los datos necesarios para tramitar la gestión del anuncio creado, así como los datos bancarios o de tarjetas de crédito en el momento en el que se contraten los mismos. Los Usuarios Particulares pueden contratar con los Anunciantes facilitando sus datos. Los datos son aportados directamente por los Particulares a los Anunciantes, siendo Quid un mero intermediario.
-	Quid se configura como encargado del tratamiento respecto a los Anunciantes, ya que, sirve como plataforma desde la que pueden comercializar sus servicios o productos, siendo los Anunciantes responsables de tratamiento de los datos de los Particulares que contratan sus servicios o compren sus productos, así como, responsables de la difusión de imágenes en las que aparezcan menores, siendo el Anunciante quien deba recabar el consentimiento de los mayores de 14 años o de sus padres o tutores legales en el caso de menores de 14 años.
-	Quid tratará los datos de las transacciones y acuerdos entre Anunciantes y Particulares con el fin de garantizar el funcionamiento correcto de la intermediación y gestionar las comisiones que se puedan derivar de sus servicios, todo ello como encargado de tratamiento. Por ello, este tratamiento se basa en la ejecución contractual propia de la intermediación entre las partes. 
-	Por su parte, la base jurídica del tratamiento de los datos relativos a la publicación del anuncio se sustenta en la relación contractual entablada entre el usuario Anunciante y Quid por publicar anuncios en su plataforma. 
-	El plazo de conservación de los datos relativos a la contratación será el adecuado para cumplir con las obligaciones contractuales y, en todo caso, hasta cinco años más por gestiones tributarias y para cubrir posibles responsabilidades, salvo que sean aplicables otros plazos. Los datos relativos al anuncio serán conservados mientras el anuncio estuviera publicado y no hubiera finalizado la prestación del servicio o eliminado el anuncio del Quid.
+                funcionalidades de su cuenta personal. El registro en Quid permite a los Anunciantes publicar servicios y productos relacionados 
+                con [DEFINIR] y a los Particulares contratar los servicios y comprar productos ofrecidos por ellos. Si el servicio es disfrutado 
+                por un menor de edad, se deberán consignar sus datos y contar con la autorización de los padres o tutor legal para el tratamiento 
+                de los mismos. Así autoriza el Usuario a que las publicaciones, imágenes y comentarios realizados puedan ser utilizados por Quid, 
+                para su publicación en la plataforma. 
+	        La base jurídica del tratamiento de tales datos se sustenta en el  la ejecución del contrato con el Usuario. 
+	        Sus datos serán conservados mientras forme parte de la comunidad y se encuentre registrado, si bien, en caso de publicación de 
+                comentarios en Quid, los mismos podrán permanecer inalterados salvo que el usuario los borre o solicite su borrado, salvo que sean 
+                aplicables otros plazos.
+      c.	Identificación y verificación: Mediante el registro en el Marketplace y el uso de sus funcionalidades, será necesario que el 
+                Usuario proporcione sus datos identificativos, de contacto, económicos y profesionales con el objetivo de tramitar un proceso de 
+                identificación y verificación de la identidad, titularidad real y origen de fondos previamente al establecimiento de una relación 
+                comercial o ejecución de cualquier operación o transacción en el Marketplace.
+	        La base jurídica del tratamiento de tales datos se sustenta en una obligación legal de Quid con fines de prevención del blanqueo de 
+                capitales y de financiación del terrorismo.
+	        El plazo de conservación de los datos para esta finalidad será el de diez años, salvo que sean aplicables otros plazos.
+      d.	Compra o Contratación: El Usuario Particular puede contratar o comprar los servicios o productos publicados por los Anunciantes en 
+                Quid. Para ello, deberá facilitar sus datos de contacto, y aquellos datos necesarios para tramitar la gestión de la compra y el 
+                pedido (lo que incluye su envío a través de empresas transportistas) realizado como datos bancarios o de tarjetas de crédito en el 
+                momento en el que se contraten o compren los mismos.
+                Para ello, los Particulares deberán completar los pasos requeridos, facilitando los datos necesarios para tramitar la gestión, así 
+                como los datos bancarios o de tarjetas de crédito en el momento en el que se contraten o compren los mismos. Los Particulares 
+                pueden contratar con los Anunciantes facilitando sus datos directamente a estos, siendo Quid un mero intermediario.
+	        En este sentido, el Anunciante será el Responsable del tratamiento de los datos personales de tales destinatarios de los productos 
+                y servicios, así como, de la difusión de imágenes en las que aparezcan menores, en su caso, siendo el Anunciante quien deba recabar 
+                el consentimiento de los mayores de 14 años o de sus padres o tutores en el caso de menores de 14 años.
+	        Quid tratará los datos de las transacciones y acuerdos entre Anunciantes y Particulares con el fin de garantizar el funcionamiento 
+                correcto de la intermediación y gestionar las comisiones que se puedan derivar de sus servicios, todo ello como encargado de 
+                tratamiento. Por ello, este tratamiento se basa en la ejecución contractual propia de la intermediación entre las partes. 
+	        El plazo de conservación de los datos relativos a la contratación o compra será el adecuado para cumplir con las obligaciones 
+                contractuales y, en todo caso, hasta cinco años más por gestiones tributarias y para cubrir posibles responsabilidades, salvo que 
+                sean aplicables otros plazos.
+      e.	Publicación de anuncios: Los Anunciantes pueden publicar distintos servicios y productos en el Marketplace y los Particulares 
+                podrán contratar o comprar. Para ello, los Anunciantes deberán completar los pasos requeridos, facilitando los datos necesarios 
+                para tramitar la gestión del anuncio creado, así como los datos bancarios o de tarjetas de crédito en el momento en el que se 
+                contraten los mismos. Los Usuarios Particulares pueden contratar con los Anunciantes facilitando sus datos. Los datos son aportados 
+                directamente por los Particulares a los Anunciantes, siendo Quid un mero intermediario.
+	        Quid se configura como encargado del tratamiento respecto a los Anunciantes, ya que, sirve como plataforma desde la que pueden 
+                comercializar sus servicios o productos, siendo los Anunciantes responsables de tratamiento de los datos de los Particulares que 
+                contratan sus servicios o compren sus productos, así como, responsables de la difusión de imágenes en las que aparezcan menores, 
+                siendo el Anunciante quien deba recabar el consentimiento de los mayores de 14 años o de sus padres o tutores legales en el caso de 
+                menores de 14 años.
+	        Quid tratará los datos de las transacciones y acuerdos entre Anunciantes y Particulares con el fin de garantizar el funcionamiento 
+                correcto de la intermediación y gestionar las comisiones que se puedan derivar de sus servicios, todo ello como encargado de 
+                tratamiento. Por ello, este tratamiento se basa en la ejecución contractual propia de la intermediación entre las partes. 
+	        Por su parte, la base jurídica del tratamiento de los datos relativos a la publicación del anuncio se sustenta en la relación 
+                contractual entablada entre el usuario Anunciante y Quid por publicar anuncios en su plataforma. 
+	        El plazo de conservación de los datos relativos a la contratación será el adecuado para cumplir con las obligaciones contractuales 
+                y, en todo caso, hasta cinco años más por gestiones tributarias y para cubrir posibles responsabilidades, salvo que sean aplicables 
+                otros plazos. Los datos relativos al anuncio serán conservados mientras el anuncio estuviera publicado y no hubiera finalizado la 
+                prestación del servicio o eliminado el anuncio del Quid.
 f.	Cookies: El Sitio Web dispone de tecnología para la implantación de archivos denominados cookies en el equipo que sea utilizado para el acceso y navegación por el Sitio Web. Las cookies pueden ser bloqueadas o deshabilitadas en cualquier momento a través de las opciones de configuración del navegador. Si desea más información puede consultar nuestra política de Cookies1. 
 	La base jurídica del tratamiento de tales datos se sustenta en el consentimiento del Usuario.
 g.	Publicidad: Si el Usuario lo autoriza expresamente, Quid podrá enviarle publicidad de los servicios y/o promociones disponibles en el Sitio Web, como por ejemplo novedades y/o descuentos entre otros.
