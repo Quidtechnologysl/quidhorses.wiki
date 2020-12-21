@@ -1,32 +1,68 @@
-Términos de publicación de anuncios
-​ 1. Identificación de las Partes
-Los presentes Términos de publicación de anuncios regulan la contratación de los servicios ofrecidos a través de Quid. Las partes intervinientes en dicha contratación son:
-a.	Quid (en adelante, el Titular) con NIF B01882836 y con domicilio en Avda. Madariaga 1-3, Bilbao, Vizcaya, 48014, es titular del Marketplace accesible a través de la URL: [INSERTAR] como intermediario tecnológico en la relación contractual entre el Anunciante y el Particular.
-b.	El Anunciante, entendido como toda persona física mayor de edad que se encuentre registrada como Usuario en el Marketplace accesible a través de la URL [INSERTAR] y complete todos los pasos orientados a la publicación de anuncios, de forma libre y voluntaria con el fin de ofrecer sus productos o servicios. En adelante, toda vez que sean usuarios Anunciantes del Markteplace, serán referidos como ”Anunciantes”. Conforme a lo dispuesto en la Ley de Consumidores y Usuarios, los Anunciantes no tienen la consideración de consumidor o usuario al actuar con un propósito relacionado con su actividad comercial, empresarial, oficio o profesión.
-​ 2. Objeto
-El objeto de las presentes Condiciones es es establecer un marco a la publicación de anuncios realizados en la plataforma por parte de los Anunciantes. 
-Quid es un Marketplace que pone a disposición de los Usuarios Particulares un espacio común para quienes deseen encontrar servicios de [DEFINIR] así como, productos relacionados con [DEFINIR] ofrecido por los Anunciantes. 
-​ 3. Publicación de anuncios por los Anunciantes 
-3.1. Proceso de publicación1
-El proceso de publicación de anuncios puede ser realizado a través del Marketplace, mediante la identificación como Usuario Registrado a través del formulario establecido a tal efecto indicando los datos requeridos en el momento de contratación.
-A continuación, el Anunciante deberá:
-a.	Hacer clic sobre “Crear anuncio2”. 
-b.	Una vez que el Anunciante hubiera pulsado sobre el anterior botón, deberá comprobar que los servicios o productos de cada anuncio se corresponden con la selección efectuada.
-c.	Tras ello, en caso de que la publicación no se realice como Usuario registrado, el Anunciante  deberá registrarse previamente y consignar todos los datos necesarios para crear el anuncio.
-	Quid, mandará al Usuario un correo en el que le informa de que su suscripción está siendo procesada y que pronto recibirá respuesta para la activación de su cuenta. Quid le facilitará el acceso a su cuenta a través del envío por correo de un sistema de autenticación de doble factor, momento a partir del cual pasa a ser Usuario Registrado.
-	En todos aquellos casos, en los cuales el acceso hubiera sido realizado de manera que no se hubiera obtenido la información relativa a los datos identificativos del usuario, la dirección o método de pago, será necesario que el usuario consigne tales, de manera que se pueda gestionar la tramitación de la publicación.
-d. Será necesario que el Anunciante introduzca los datos relativos a su condición como Usuario   incluyendo sus datos empresariales y/o fiscales, tales como: razón social y NIF, datos de la persona de contacto y datos de facturación.
-e. 	Asimismo, el Anunciante deberá informar sobre los datos requeridos y acerca del tratamiento de los datos que recabe de los usuarios que contraten sus servicios mostrándolo en el encabezado de cada apartado que publique.
-f.	Toda vez que el Anunciante hubiera facilitado estos datos, deberá, tras revisar su solicitud, confirmar su voluntad de publicar el anuncio y formalizar la publicación del anuncio.
-3.2. Normas para la publicación de anuncios
-a.	El Anunciante debe ser titular de los servicios o productos publicados o tener autorización para su puesta a disposición en la plataforma.
-b.	Asimismo, deberá facilitar una serie de datos de los mismos, como son la descripción, fechas del evento etc. El Anunciante debe revelar cualquier deficiencia, restricción y requisitos que puedan ser relevantes, debiendo proporcionar cualquier otra información pertinente que Quid solicite.
-c.	El Anunciante es responsable de mantener actualizada en todo momento la información de su anuncio, incluida la disponibilidad de fechas del mismo.
-d.	En cualquier caso, deberá fijarse un precio (incluidos Impuestos, si procede) para el anuncio, así como cualquier cuestión adicional incluida.
-e.	Lo aportado y mencionado durante el proceso de publicación del anuncio (servicios, plazo etc.), formará parte de las Condiciones Particulares establecidas entre el Anunciante y el Particular.
-f.	Es responsabilidad del Anunciante ser propietario y prestador único y exclusivo de lo anunciado, debiendo tener todos los derechos, licencias, consentimientos y descargos de responsabilidad necesarios para poder poner dicho anuncio a disposición en Quid.
-g.	Quid no revisa los anuncios publicados en la plataforma, si bien se reserva el derecho de retirar aquellos anuncios que incumplan o contravengan lo dispuesto en los presentes términos o cualesquiera otros aplicables.
+TÉRMINOS DE PUBLICACIÓN DE ANUNCIOS
+
+​1. Identificación de las Partes
+   Los presentes Términos de publicación de anuncios regulan la contratación de los servicios ofrecidos a través de Quid. Las partes intervinientes 
+   en dicha contratación son:
+ 
+   a.	Quid (en adelante, el Titular) con NIF B01882836 y con domicilio en Avda. Madariaga 1-3, Bilbao, Vizcaya, 48014, es titular del Marketplace 
+        accesible a través de la URL: [INSERTAR] como intermediario tecnológico en la relación contractual entre el Anunciante y el Particular.
+   b.	El Anunciante, entendido como toda persona física mayor de edad que se encuentre registrada como Usuario en el Marketplace accesible a 
+        través de la URL [INSERTAR] y complete todos los pasos orientados a la publicación de anuncios, de forma libre y voluntaria con el fin de 
+        ofrecer sus productos o servicios. En adelante, toda vez que sean usuarios Anunciantes del Markteplace, serán referidos como ”Anunciantes”. 
+        Conforme a lo dispuesto en la Ley de Consumidores y Usuarios, los Anunciantes no tienen la consideración de consumidor o usuario al actuar 
+        con un propósito relacionado con su actividad comercial, empresarial, oficio o profesión.
+
+2. Objeto
+   El objeto de las presentes Condiciones es es establecer un marco a la publicación de anuncios realizados en la plataforma por parte de los    
+   Anunciantes. 
+   Quid es un Marketplace que pone a disposición de los Usuarios Particulares un espacio común para quienes deseen encontrar servicios de [DEFINIR] 
+   así como, productos relacionados con [DEFINIR] ofrecido por los Anunciantes. 
+
+​3. Publicación de anuncios por los Anunciantes 
+
+   3.1. Proceso de publicación1
+        El proceso de publicación de anuncios puede ser realizado a través del Marketplace, mediante la identificación como Usuario Registrado a 
+        través del formulario establecido a tal efecto indicando los datos requeridos en el momento de contratación.
+        A continuación, el Anunciante deberá:
+
+        a.	Hacer clic sobre “Crear anuncio2”. 
+        b.	Una vez que el Anunciante hubiera pulsado sobre el anterior botón, deberá comprobar que los servicios o productos de cada anuncio 
+                se corresponden con la selección efectuada.
+        c. 	Tras ello, en caso de que la publicación no se realice como Usuario registrado, el Anunciante  deberá registrarse previamente y 
+                consignar todos los datos necesarios para crear el anuncio.
+	        Quid, mandará al Usuario un correo en el que le informa de que su suscripción está siendo procesada y que pronto recibirá respuesta 
+                para la activación de su cuenta. Quid le facilitará el acceso a su cuenta a través del envío por correo de un sistema de 
+                autenticación de doble factor, momento a partir del cual pasa a ser Usuario Registrado.
+	        En todos aquellos casos, en los cuales el acceso hubiera sido realizado de manera que no se hubiera obtenido la información 
+                relativa a los datos identificativos del usuario, la dirección o método de pago, será necesario que el usuario consigne tales, de 
+                manera que se pueda gestionar la tramitación de la publicación.
+       d.       Será necesario que el Anunciante introduzca los datos relativos a su condición como Usuario   incluyendo sus datos empresariales 
+                y/o fiscales, tales como: razón social y NIF, datos de la persona de contacto y datos de facturación.
+       e. 	Asimismo, el Anunciante deberá informar sobre los datos requeridos y acerca del tratamiento de los datos que recabe de los usuarios 
+                que contraten sus servicios mostrándolo en el encabezado de cada apartado que publique.
+       f.	Toda vez que el Anunciante hubiera facilitado estos datos, deberá, tras revisar su solicitud, confirmar su voluntad de publicar el 
+                anuncio y formalizar la publicación del anuncio.
+
+   3.2. Normas para la publicación de anuncios
+
+        a.	El Anunciante debe ser titular de los servicios o productos publicados o tener autorización para su puesta a disposición en la 
+                plataforma.
+        b.	Asimismo, deberá facilitar una serie de datos de los mismos, como son la descripción, fechas del evento etc. El Anunciante debe  
+                revelar cualquier deficiencia, restricción y requisitos que puedan ser relevantes, debiendo proporcionar cualquier otra información 
+                pertinente que Quid solicite.
+        c.	El Anunciante es responsable de mantener actualizada en todo momento la información de su anuncio, incluida la disponibilidad de 
+                fechas del mismo.
+        d.	En cualquier caso, deberá fijarse un precio (incluidos Impuestos, si procede) para el anuncio, así como cualquier cuestión 
+                adicional incluida.
+        e.	Lo aportado y mencionado durante el proceso de publicación del anuncio (servicios, plazo etc.), formará parte de las Condiciones 
+                Particulares establecidas entre el Anunciante y el Particular.
+        f.	Es responsabilidad del Anunciante ser propietario y prestador único y exclusivo de lo anunciado, debiendo tener todos los derechos, 
+                licencias, consentimientos y descargos de responsabilidad necesarios para poder poner dicho anuncio a disposición en Quid.
+        g.	Quid no revisa los anuncios publicados en la plataforma, si bien se reserva el derecho de retirar aquellos anuncios que incumplan o 
+                contravengan lo dispuesto en los presentes términos o cualesquiera otros aplicables.
+
 3.3. Política de pagos, comisiones y características de los servicios
+
 Los precios y características de los servicios dependerán de lo establecido por el Anunciante en su sección que serán los mostrados en cada momento en el Marketplace y formará parte de las Condiciones Particulares suscritas entre el Anunciante y el Particular conforme a lo dispuesto en las Condiciones Generales de Uso3 de Quid. 
 Quid cobra una comisión que depende de la plataforma usada4. La plataforma de pagos puede cobrar una comisión adicional. Quid utiliza la infraestructura de pagos de [DEFINIR], para lo cual el Titular cobra una comisión por cada contratación del servicio realizada y conforme a lo dispuesto durante el proceso de pago. La cuota mínima por transacción es de [DEFINIR]..
 Mediante la aceptación de estas Condiciones, el Particular permite el envío de factura electrónica, en su caso, por parte del Titular una vez realizado el pago de los productos o servicios. 
