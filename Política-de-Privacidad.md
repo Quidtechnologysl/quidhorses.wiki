@@ -66,16 +66,23 @@ Recogida de datos, finalidades, base de legitimación y plazos de conservación:
                 y, en todo caso, hasta cinco años más por gestiones tributarias y para cubrir posibles responsabilidades, salvo que sean aplicables 
                 otros plazos. Los datos relativos al anuncio serán conservados mientras el anuncio estuviera publicado y no hubiera finalizado la 
                 prestación del servicio o eliminado el anuncio del Quid.
-f.	Cookies: El Sitio Web dispone de tecnología para la implantación de archivos denominados cookies en el equipo que sea utilizado para el acceso y navegación por el Sitio Web. Las cookies pueden ser bloqueadas o deshabilitadas en cualquier momento a través de las opciones de configuración del navegador. Si desea más información puede consultar nuestra política de Cookies1. 
-	La base jurídica del tratamiento de tales datos se sustenta en el consentimiento del Usuario.
-g.	Publicidad: Si el Usuario lo autoriza expresamente, Quid podrá enviarle publicidad de los servicios y/o promociones disponibles en el Sitio Web, como por ejemplo novedades y/o descuentos entre otros.
-	La base jurídica del tratamiento de tales datos se sustenta en el consentimiento del Usuario.
-	El plazo de conservación de los datos será del tiempo que permanezca dado de alta en nuestros sistema para el envío de publicidad y no haya revocado su consentimiento.
-	En cualquier momento puede revocar su consentimiento a través de los enlaces facilitados o escribiéndonos a [INSERTAR DIRECCIÓN DE CORREO ELECTRÓNICO].
+           f.	Cookies: El Sitio Web dispone de tecnología para la implantación de archivos denominados cookies en el equipo que sea utilizado 
+                para el acceso y navegación por el Sitio Web. Las cookies pueden ser bloqueadas o deshabilitadas en cualquier momento a través de 
+                las opciones de configuración del navegador. Si desea más información puede consultar nuestra política de Cookies1. 
+	        La base jurídica del tratamiento de tales datos se sustenta en el consentimiento del Usuario.
+           g.	Publicidad: Si el Usuario lo autoriza expresamente, Quid podrá enviarle publicidad de los servicios y/o promociones disponibles en 
+                el Sitio Web, como por ejemplo novedades y/o descuentos entre otros.
+	        La base jurídica del tratamiento de tales datos se sustenta en el consentimiento del Usuario.
+	        El plazo de conservación de los datos será del tiempo que permanezca dado de alta en nuestros sistema para el envío de publicidad y 
+                no haya revocado su consentimiento.
+	        En cualquier momento puede revocar su consentimiento a través de los enlaces facilitados o escribiéndonos a [INSERTAR DIRECCIÓN DE 
+                CORREO ELECTRÓNICO].
+
 Ejercicio de derechos
+
 Asimismo, el Usuario puede revocar el consentimiento para el tratamiento, haciendo ejercicio de los derechos de acceso, rectificación, supresión, portabilidad, oposición y limitación al tratamiento, poniéndolo en conocimiento de Quid a través de un correo electrónico dirigido a [INSERTAR DIRECCIÓN DE CORREO ELECTRÓNICO] o indicándolo a la dirección arriba indicada, señalando como asunto “Protección de Datos”. En alguna ocasión especial, cuando el responsable tenga dudas sobre la identidad del Usuario le podremos solicitar al Usuario que acredite su identidad mediante documento oficial, por ejemplo para para evitar el acceso a sus datos por parte de terceros. 
 Por ultimo, el Usuario podrá comunicar cualquier modificación por escrito o solicitar la baja, indicándolo en cualquiera de las direcciones facilitadas.
 En cualquier momento, el Usuario podrá presentar una reclamación ante la Agencia Española de Protección de Datos para hacer valer sus derechos.
 Modificación de la Política de privacidad
 Quid se reserva el derecho de modificar en cualquier momento su política de privacidad, respetando la legislación vigente en materia de protección de datos y previa la debida comunicación a los interesados.
-Idioma aplicable a la presente política de privacidad
+Idioma aplicable a la presente política de privacidad.
