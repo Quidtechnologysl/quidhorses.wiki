@@ -61,13 +61,20 @@ TÉRMINOS DE PUBLICACIÓN DE ANUNCIOS
         g.	Quid no revisa los anuncios publicados en la plataforma, si bien se reserva el derecho de retirar aquellos anuncios que incumplan o 
                 contravengan lo dispuesto en los presentes términos o cualesquiera otros aplicables.
 
-3.3. Política de pagos, comisiones y características de los servicios
+   3.3. Política de pagos, comisiones y características de los servicios
 
-Los precios y características de los servicios dependerán de lo establecido por el Anunciante en su sección que serán los mostrados en cada momento en el Marketplace y formará parte de las Condiciones Particulares suscritas entre el Anunciante y el Particular conforme a lo dispuesto en las Condiciones Generales de Uso3 de Quid. 
-Quid cobra una comisión que depende de la plataforma usada4. La plataforma de pagos puede cobrar una comisión adicional. Quid utiliza la infraestructura de pagos de [DEFINIR], para lo cual el Titular cobra una comisión por cada contratación del servicio realizada y conforme a lo dispuesto durante el proceso de pago. La cuota mínima por transacción es de [DEFINIR]..
-Mediante la aceptación de estas Condiciones, el Particular permite el envío de factura electrónica, en su caso, por parte del Titular una vez realizado el pago de los productos o servicios. 
-3.4. Quid como encargo de tratamiento por cuenta de los Anunciantes
-a.	Quid es un Marketplace, por lo que se configura como encargado del tratamiento respecto a los Usuarios Anunciantes, ya que, sirve como plataforma desde la que pueden comercializar sus servicios o productos, siendo los Anunciantes responsables de tratamiento de los datos de los Particulares que contratan sus servicios o compren sus productos. 
+        Los precios y características de los servicios dependerán de lo establecido por el Anunciante en su sección que serán los mostrados en cada 
+        momento en el Marketplace y formará parte de las Condiciones Particulares suscritas entre el Anunciante y el Particular conforme a lo 
+        dispuesto en las Condiciones Generales de Uso3 de Quid. 
+        Quid cobra una comisión que depende de la plataforma usada4. La plataforma de pagos puede cobrar una comisión adicional. Quid utiliza la 
+        infraestructura de pagos de [DEFINIR], para lo cual el Titular cobra una comisión por cada contratación del servicio realizada y conforme a 
+        lo dispuesto durante el proceso de pago. La cuota mínima por transacción es de [DEFINIR]..
+        Mediante la aceptación de estas Condiciones, el Particular permite el envío de factura electrónica, en su caso, por parte del Titular una 
+        vez realizado el pago de los productos o servicios. 
+
+   3.4. Quid como encargo de tratamiento por cuenta de los Anunciantes
+
+        a.	Quid es un Marketplace, por lo que se configura como encargado del tratamiento respecto a los Usuarios Anunciantes, ya que, sirve como plataforma desde la que pueden comercializar sus servicios o productos, siendo los Anunciantes responsables de tratamiento de los datos de los Particulares que contratan sus servicios o compren sus productos. 
 	En la ejecución de la relación contractual entre Quid y los Anunciantes que publiquen anuncios, Quid tratará datos personales por cuenta de aquellos (como responsables), respecto de cuyo tratamiento Quid tendrá la consideración de encargado a los efectos de la normativa aplicable. 
 b.	Quid tratará los datos a que se refiere este apartado conforme al objeto y finalidad de la relación y siempre bajo las instrucciones que el Responsable le facilite y en todo caso adoptará medidas de índole organizativa y técnica que acordes al tipo de datos que ha de tratar, a las finalidades y a los riesgos del tratamiento y realizará acciones concretas de privacidad desde el diseño y por defecto sobre aquellos tratamientos que deba realizar.
 	Quid se abstendrá de aplicar o utilizar los datos personales accedidos con fines distintos a los propios de la relación ni los comunicará, ni siquiera para su conservación, a otras personas, a menos que dicha comunicación haya sido previa y expresamente autorizada por el Responsable u obligatoria por Ley. En caso de que Quid emplee los datos para finalidades distintas, será considerado como responsable del tratamiento conforme a lo previsto en la normativa aplicable.
