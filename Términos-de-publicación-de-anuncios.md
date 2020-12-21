@@ -128,38 +128,83 @@ TÉRMINOS DE PUBLICACIÓN DE ANUNCIOS
 
 ​     4  Obligaciones de los Anunciantes 
         Mediante la aceptación de estas Condiciones, los Anunciantes se comprometen a:
-a.	Pagar en tiempo y forma las cantidades correspondientes que se hubieran especificado en el proceso de subida de anuncios. La falta de pago eximirá a Quid del cumplimiento de las obligaciones aquí expuestas, y cualesquiera otras que hubiere contraído. 
-b.	Responder de la veracidad y autenticidad de cualesquiera datos que hayan sido facilitados para publicar anuncios.
-c.	Asumir las responsabilidades derivadas de cualquiera de los requisitos exigidos por estas Condiciones para ostentar la condición de Anunciantes.
-d.	Cumplir cualesquiera otras obligaciones contenidas en las presentes Condiciones y en las Condiciones Particulares pactadas entre Anunciantes y Particulares, así como en cualesquiera otras que resultaran aplicables, asumiendo cualquier responsabilidad derivada de su incumplimiento, dejando totalmente indemne al Titular.
-​ 5. Aceptación de los Términos de publicación de anuncios
-5.1. Cuando la prestación de servicios se realiza íntegramente a través del Marketplace, el Anunciante  deberá leer los presentes Términos y aceptarlos de forma expresa, pulsando en la casilla de verificación del consentimiento correspondiente, que se encuentra desmarcada por defecto, al final del proceso de publicación de anuncios. 
-5.2. Asimismo, las presentes Condiciones son aplicables durante el posterior proceso de prestación de servicios entre los Anunciantes y Particulares o durante el posterior proceso de contratación, así como, las Condiciones Particulares establecidas entre ambas partes y las Condiciones Particulares de Registro en Quid, siempre y cuando no contravengan lo dispuesto en estas Condiciones.
+
+        a.	Pagar en tiempo y forma las cantidades correspondientes que se hubieran especificado en el proceso de subida de anuncios. La falta 
+                de pago eximirá a Quid del cumplimiento de las obligaciones aquí expuestas, y cualesquiera otras que hubiere contraído. 
+        b.	Responder de la veracidad y autenticidad de cualesquiera datos que hayan sido facilitados para publicar anuncios.
+        c.	Asumir las responsabilidades derivadas de cualquiera de los requisitos exigidos por estas Condiciones para ostentar la condición de 
+                Anunciantes.
+        d.	Cumplir cualesquiera otras obligaciones contenidas en las presentes Condiciones y en las Condiciones Particulares pactadas entre 
+                Anunciantes y Particulares, así como en cualesquiera otras que resultaran aplicables, asumiendo cualquier responsabilidad derivada 
+                de su incumplimiento, dejando totalmente indemne al Titular.
+
+​5. Aceptación de los Términos de publicación de anuncios
+
+   5.1. Cuando la prestación de servicios se realiza íntegramente a través del Marketplace, el Anunciante  deberá leer los presentes Términos y 
+        aceptarlos de forma expresa, pulsando en la casilla de verificación del consentimiento correspondiente, que se encuentra desmarcada por 
+        defecto, al final del proceso de publicación de anuncios. 
+   5.2. Asimismo, las presentes Condiciones son aplicables durante el posterior proceso de prestación de servicios entre los Anunciantes y 
+        Particulares o durante el posterior proceso de contratación, así como, las Condiciones Particulares establecidas entre ambas partes y las 
+        Condiciones Particulares de Registro en Quid, siempre y cuando no contravengan lo dispuesto en estas Condiciones.
+
 6. Exclusión de responsabilidad
-6.1. El Titular en ningún caso es responsable por los daños y perjuicios que se causen al Anunciante o Particular por causas imputables a los mismos. Única y exclusivamente, Quid será responsable por aquellos daños y perjuicios que se causen a consecuencia de las contrataciones realizadas en el Marketplace, siempre y cuando se deriven de una acción dolosa o culposa de aquel.
-6.2. A titulo meramente enunciativo, Quid no es responsable de:
-a. La utilidad que para el Anunciante tengan los servicios o productos ofrecidos en el Marketplace.
-b. Los daños personales o materiales provocados a consecuencia de la utilización de los servicios, siempre y cuando no se hubieran seguido las recomendaciones especificadas en los mismos.
-c. El incumplimiento de sus obligaciones por motivos de fuerza mayor como puedan ser, sin ánimo de ser exhaustivo, huelgas internas o externas, catástrofes naturales revueltas sociales, etc.
-d. El contenido y forma de impartición de los servicios en Quid.
-6.3. Reconoce así la Empresa que contrata bajo su propio riesgo y ventura, limitándose la actividad de Quid a la ejecución de las tareas materiales necesarias para la tramitación, gestión y prestación de tales servicios.
-6.4. En cualquier caso, la responsabilidad que asume Quid frente al Anunciante, en ningún caso incluye el lucro cesante y se limitará, como máximo y por cualquier concepto, al importe total percibido por Quid de conformidad con estas Condiciones.
+
+   6.1. El Titular en ningún caso es responsable por los daños y perjuicios que se causen al Anunciante o Particular por causas imputables a los 
+        mismos. Única y exclusivamente, Quid será responsable por aquellos daños y perjuicios que se causen a consecuencia de las contrataciones 
+        realizadas en el Marketplace, siempre y cuando se deriven de una acción dolosa o culposa de aquel.
+   6.2. A titulo meramente enunciativo, Quid no es responsable de:
+        a. La utilidad que para el Anunciante tengan los servicios o productos ofrecidos en el Marketplace.
+        b. Los daños personales o materiales provocados a consecuencia de la utilización de los servicios, siempre y cuando no se hubieran seguido 
+           las recomendaciones especificadas en los mismos.
+        c. El incumplimiento de sus obligaciones por motivos de fuerza mayor como puedan ser, sin ánimo de ser exhaustivo, huelgas internas o 
+           externas, catástrofes naturales revueltas sociales, etc.
+        d. El contenido y forma de impartición de los servicios en Quid.
+
+   6.3. Reconoce así la Empresa que contrata bajo su propio riesgo y ventura, limitándose la actividad de Quid a la ejecución de las tareas 
+        materiales necesarias para la tramitación, gestión y prestación de tales servicios.
+    6.4. En cualquier caso, la responsabilidad que asume Quid frente al Anunciante, en ningún caso incluye el lucro cesante y se limitará, como 
+         máximo y por cualquier concepto, al importe total percibido por Quid de conformidad con estas Condiciones.
+
 7. Exclusión de responsabilidad relacionada con los anuncios 
-7.1. Quid no se hace responsable de los daños y perjuicios que puedan surgir de o en relación con el uso de Quid y los servicios anunciados en la plataforma. Esto incluye, pero no se limita a: pérdida directa, pérdida del negocio o ganancias, daños causados a tu dispositivo y los datos contenidos en el mismo, así como cualquier otro daño directo o indirecto, consecuente e incidental. 
-7.2. La actividad del Titular, se limita a la intermediación y facilitación de los servicios dados por los Anunciantes o de las tareas materiales necesarias para contratar los mismos.
-7.3. El Titular no se hace responsable de los datos aportados en la creación de los anuncios, así como de los datos aportados en los distintos perfiles de los Usuarios.
-7.4. El Titular tampoco es responsable de las Condiciones Particulares (precio, servicios, cancelación etc.) que se pacten entre Anunciantes y Particulares, así como de la modificación de las mismas.
+
+   7.1. Quid no se hace responsable de los daños y perjuicios que puedan surgir de o en relación con el uso de Quid y los servicios anunciados en 
+        la plataforma. Esto incluye, pero no se limita a: pérdida directa, pérdida del negocio o ganancias, daños causados a tu dispositivo y los 
+        datos contenidos en el mismo, así como cualquier otro daño directo o indirecto, consecuente e incidental. 
+   7.2. La actividad del Titular, se limita a la intermediación y facilitación de los servicios dados por los Anunciantes o de las tareas 
+        materiales necesarias para contratar los mismos.
+   7.3. El Titular no se hace responsable de los datos aportados en la creación de los anuncios, así como de los datos aportados en los distintos 
+        perfiles de los Usuarios.
+   7.4. El Titular tampoco es responsable de las Condiciones Particulares (precio, servicios, cancelación etc.) que se pacten entre Anunciantes y 
+        Particulares, así como de la modificación de las mismas.
+
 8. Indemnización
-8.1. El incumplimiento por parte de Anunciantes de las presentes Condiciones o de cualesquiera otras que resultaran aplicables puede suponer daños y perjuicios para el Titular. En este sentido, el Usuario (sea cual sea su condición) estará obligado a resarcir a aquél de cualquier daño, perjuicio, pérdida o coste (como pueden ser los honorarios de abogados y procuradores).
-8.2. Asimismo, si por los incumplimientos del Anunciante o Particular se generaran cualquier tipo de reclamaciones o procedimientos contra el Titular, aquél deberá dejar a el titular indemne de los mismos, pudiendo éste reclamarle cualquier gasto, coste, daño o perjuicio derivado de los mismos.
+
+   8.1. El incumplimiento por parte de Anunciantes de las presentes Condiciones o de cualesquiera otras que resultaran aplicables puede suponer 
+        daños y perjuicios para el Titular. En este sentido, el Usuario (sea cual sea su condición) estará obligado a resarcir a aquél de cualquier 
+        daño, perjuicio, pérdida o coste (como pueden ser los honorarios de abogados y procuradores).
+   8.2. Asimismo, si por los incumplimientos del Anunciante o Particular se generaran cualquier tipo de reclamaciones o procedimientos contra el 
+        Titular, aquél deberá dejar a el titular indemne de los mismos, pudiendo éste reclamarle cualquier gasto, coste, daño o perjuicio derivado 
+        de los mismos.
+
 9. Modificaciones
-9.1. Las presentes Condiciones pueden ser en cualquier momento modificadas y/o actualizadas sin necesidad de previo aviso. Las modificaciones efectuadas entrarán en vigor a partir de su publicación en el Markteplace, sea cual sea el medio y forma empleado para ello.
-9.2. Quid no es responsable de las modificaciones dadas entre Anunciantes y Particulares de las Condiciones Particulares pactadas entre las partes.
+
+    9.1. Las presentes Condiciones pueden ser en cualquier momento modificadas y/o actualizadas sin necesidad de previo aviso. Las modificaciones 
+         efectuadas entrarán en vigor a partir de su publicación en el Markteplace, sea cual sea el medio y forma empleado para ello.
+    9.2. Quid no es responsable de las modificaciones dadas entre Anunciantes y Particulares de las Condiciones Particulares pactadas entre las 
+         partes.
+
 10. Otras cuestiones
-10.1. Salvaguarda e interpretación
-Si la Autoridad competente declarara alguna de estas disposiciones como ilegal, inválida o no ejecutable, ello supondrá que la misma deba ser interpretada de la manera más próxima a la intención original de tal disposición. En cualquier caso, tal declaración respecto de alguna o algunas cláusulas no perjudicará la validez de las restantes.
-La no exigencia por parte de Quid del cumplimiento estricto de alguno de los términos de estos Términos, no constituye ni podrá interpretarse en ningún caso como una renuncia por su parte a exigirlo en un futuro.
-10.2. Idioma
-El idioma aplicable a estos Términos es el español. Si se ofrecen versiones en otros idiomas, es únicamente por mera cortesía, para la comodidad de los Anunciantes. Por ello, éste acepta expresamente que las mismas se rijan por su versión en español. En caso de contradicción, prevalecerá la versión en español.
-10.3. Legislación y fuero
-Las relaciones entre el Titular con los Anunciantes se regirán por la legislación española y las discrepancias o conflictos en torno a estas Condiciones se someterán a los Juzgados y Tribunales de Bilbao.
+
+    10.1. Salvaguarda e interpretación
+          Si la Autoridad competente declarara alguna de estas disposiciones como ilegal, inválida o no ejecutable, ello supondrá que la misma deba 
+          ser interpretada de la manera más próxima a la intención original de tal disposición. En cualquier caso, tal declaración respecto de 
+          alguna o algunas cláusulas no perjudicará la validez de las restantes.
+          La no exigencia por parte de Quid del cumplimiento estricto de alguno de los términos de estos Términos, no constituye ni podrá 
+          interpretarse en ningún caso como una renuncia por su parte a exigirlo en un futuro.
+     10.2. Idioma
+         El idioma aplicable a estos Términos es el español. Si se ofrecen versiones en otros idiomas, es únicamente por mera cortesía, para la 
+         comodidad de los Anunciantes. Por ello, éste acepta expresamente que las mismas se rijan por su versión en español. En caso de 
+         contradicción, prevalecerá la versión en español.
+     10.3. Legislación y fuero
+         Las relaciones entre el Titular con los Anunciantes se regirán por la legislación española y las discrepancias o conflictos en torno a 
+         estas Condiciones se someterán a los Juzgados y Tribunales de Bilbao.
