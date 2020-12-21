@@ -1,14 +1,21 @@
 POLÍTICA DE PRIVACIDAD
 
+
 Responsable del tratamiento
+
 
 El responsable del tratamiento de los datos recabados es Quid Technology, S.L. con NIF B01882836 (en adelante Quid) y domicilio en Avda. Madariaga 1-3, Bilbao, Vizcaya, 48014 titular del Sitio Web PAGINA WEB.
 La presente Política de Privacidad regula la recogida y tratamiento de los datos personales que sean proporcionados por los Usuarios, cuando accedan, naveguen o hagan uso de las funcionalidades del Sitio Web.
 Recogida de datos, finalidades, base de legitimación y plazos de conservación:
-a.	Contacto: El Usuario puede ponerse en contacto, a través de los formularios establecidos a tal efecto en el Sitio Web. Deberá facilitar sus dados identificativos, así como el motivo, asunto o cuestión. Quid utilizará esos datos para tramitar la consulta y contactar con el Usuario. 
-	La base jurídica del tratamiento de tales datos se sustenta en el consentimiento del Usuario.
-	El plazo de conservación de los datos para esta finalidad será el un año, salvo que sean aplicables otros plazos.
-b.	Registro de Usuarios: Mediante el registro en el Marketplace, será necesario que el Usuario proporcione sus datos identificativos, como nombre, apellidos y correo electrónico para la tramitación del registro en el Marketplace y permitir el acceso a las funcionalidades de su cuenta personal. El registro en Quid permite a los Anunciantes publicar servicios y productos relacionados con [DEFINIR] y a los Particulares contratar los servicios y comprar productos ofrecidos por ellos. Si el servicio es disfrutado por un menor de edad, se deberán consignar sus datos y contar con la autorización de los padres o tutor legal para el tratamiento de los mismos. Así autoriza el Usuario a que las publicaciones, imágenes y comentarios realizados puedan ser utilizados por Quid, para su publicación en la plataforma. 
+
+        a.	Contacto: El Usuario puede ponerse en contacto, a través de los formularios establecidos a tal efecto en el Sitio Web. Deberá 
+                facilitar sus dados identificativos, así como el motivo, asunto o cuestión. Quid utilizará esos datos para tramitar la consulta   y 
+                contactar con el Usuario. 
+	        La base jurídica del tratamiento de tales datos se sustenta en el consentimiento del Usuario.
+	        El plazo de conservación de los datos para esta finalidad será el un año, salvo que sean aplicables otros plazos. 
+       b.	Registro de Usuarios: Mediante el registro en el Marketplace, será necesario que el Usuario proporcione sus datos identificativos, 
+                como nombre, apellidos y correo electrónico para la tramitación del registro en el Marketplace y permitir el acceso a las 
+                funcionalidades de su cuenta personal. El registro en Quid permite a los Anunciantes publicar servicios y productos relacionados con [DEFINIR] y a los Particulares contratar los servicios y comprar productos ofrecidos por ellos. Si el servicio es disfrutado por un menor de edad, se deberán consignar sus datos y contar con la autorización de los padres o tutor legal para el tratamiento de los mismos. Así autoriza el Usuario a que las publicaciones, imágenes y comentarios realizados puedan ser utilizados por Quid, para su publicación en la plataforma. 
 	La base jurídica del tratamiento de tales datos se sustenta en el  la ejecución del contrato con el Usuario. 
 	Sus datos serán conservados mientras forme parte de la comunidad y se encuentre registrado, si bien, en caso de publicación de comentarios en Quid, los mismos podrán permanecer inalterados salvo que el usuario los borre o solicite su borrado, salvo que sean aplicables otros plazos.
 c.	Identificación y verificación: Mediante el registro en el Marketplace y el uso de sus funcionalidades, será necesario que el Usuario proporcione sus datos identificativos, de contacto, económicos y profesionales con el objetivo de tramitar un proceso de identificación y verificación de la identidad, titularidad real y origen de fondos previamente al establecimiento de una relación comercial o ejecución de cualquier operación o transacción en el Marketplace.
