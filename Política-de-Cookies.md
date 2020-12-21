@@ -29,23 +29,31 @@ En concreto y según su finalidad, Quid utiliza en el Sitio Web los siguientes t
         publicitario en el Sitio Web. Por ejemplo, las que sirven para el mantenimiento de la sesión, la gestión del tiempo de respuesta, 
         rendimiento o validación de opciones, etc.
     c.	Cookies de análisis o medición: permiten obtener información orientada al análisis estadístico del uso que los usuarios hacen de la página. 
-        Así, permiten conocer las preferencias de los usuarios con el fin de mejorar la oferta de servicios y limitar los impactos publicitarios. Por ejemplo, analizando los términos de búsqueda empleados por los usuarios para llegar a la página, estudiando el área geográfica a la que pertenecen la mayor parte de usuarios o limitando la aparición de anuncios repetidos en el Sitio Web.
-d.	Cookies de publicidad comportamental: permiten la gestión de los espacios publicitarios existentes en la página de manera que a cada Usuario se le ofrezca contenido publicitario acorde a sus hábitos de navegación y a sus preferencias, así como otra información que facilite durante la navegación.
-En el caso de que optes por no aceptar las cookies, no descargaremos ninguna, salvo aquellas que la norma nos permite (como cookies de personalización de idioma o técnicas).
-A continuación se ofrece un listado que agrupa las cookies empeladas en Quid, indicando el tipo, origen, finalidad, así como un enlace para que el usuario pueda acceder a las Políticas de Cookies de los distintos sitios web de procedencia.
-COOKIES PROPIAS
-Cookies
-Origen
-Información
-Finalidad
-Opt-out
- [NOMBRE]
-[ORIGEN]
-[INFORMACIÓN]
-[FINALIDAD]
-[[INFORMACIÓN]]2
-COOKIES DE TERCEROS
+        Así, permiten conocer las preferencias de los usuarios con el fin de mejorar la oferta de servicios y limitar los impactos publicitarios. 
+        Por ejemplo, analizando los términos de búsqueda empleados por los usuarios para llegar a la página, estudiando el área geográfica a la que 
+        pertenecen la mayor parte de usuarios o limitando la aparición de anuncios repetidos en el Sitio Web.
+    d.	Cookies de publicidad comportamental: permiten la gestión de los espacios publicitarios existentes en la página de manera que a cada 
+        Usuario se le ofrezca contenido publicitario acorde a sus hábitos de navegación y a sus preferencias, así como otra información que 
+        facilite durante la navegación.
+        En el caso de que optes por no aceptar las cookies, no descargaremos ninguna, salvo aquellas que la norma nos permite (como cookies de 
+        personalización de idioma o técnicas).
+        A continuación se ofrece un listado que agrupa las cookies empeladas en Quid, indicando el tipo, origen, finalidad, así como un enlace para 
+        que el usuario pueda acceder a las Políticas de Cookies de los distintos sitios web de procedencia.
+        COOKIES PROPIAS
+        Cookies
+        Origen
+        Información
+        Finalidad
+        Opt-out
+        [NOMBRE]
+        [ORIGEN]
+        [INFORMACIÓN]
+        [FINALIDAD]
+        [[INFORMACIÓN]]2
+        COOKIES DE TERCEROS
+
 (la información recogida a continuación ha sido facilitada por esos terceros)
+
 Cookies
 Origen
 Información
@@ -56,9 +64,13 @@ Opt-out
 [INFORMACIÓN]
 [FINALIDAD]
  [INFORMACIÓN]
+
 De este modo, donde se cita el nombre de la empresa de origen, deberá insertarse un enlace que conduzca a dicho sitio web. El texto “Clic” deberá contener un enlace que conduzca a las Políticas de Cookies de los sitios webs de procedencia de las cookies o a las opciones de personalización de las Cookies.
+
 Además de las cookies, tanto nosotros como las empresas arriba listadas podemos utilizar “píxeles de seguimiento” (también conocidos como web beacons o pixel tags). Se trata de pequeñas imágenes transparentes que se integran en el propio Sitio Web (y por tanto, no se almacenan en su equipo), y que nos permiten verificar aspectos como el número de visitantes de una página concreta o la configuración técnica del navegador de los usuarios que acceden a ella. Las finalidades para las que se utilizan son análogas a las descritas en la tabla anterior.
+
 ​ 4. Cómo cambiar la configuración de las cookies o revocar el consentimiento
+
 En cualquier momento podrás retirar tu consentimiento al uso de cookies. Para ello podrás:
     • Gestionar los consentimientos de cookies administrando tus preferencias por medio del panel de configuración que ponemos a tu disposición en la página principal del Sitio Web. Pero también puedes acceder a él desde aquí3. 
     • Desactivar o bloquear la descarga de Cookies a través de las funciones específicas del navegador que utilices. Te facilitamos a continuación un listado de instrucciones y enlaces sobre los pasos a seguir para la activación, desactivación, borrado y gestión de cookies en función de cada navegador: 
