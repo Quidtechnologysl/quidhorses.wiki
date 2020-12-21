@@ -1,5 +1,7 @@
-Política de Privacidad
+POLÍTICA DE PRIVACIDAD
+
 Responsable del tratamiento
+
 El responsable del tratamiento de los datos recabados es Quid Technology, S.L. con NIF B01882836 (en adelante Quid) y domicilio en Avda. Madariaga 1-3, Bilbao, Vizcaya, 48014 titular del Sitio Web PAGINA WEB.
 La presente Política de Privacidad regula la recogida y tratamiento de los datos personales que sean proporcionados por los Usuarios, cuando accedan, naveguen o hagan uso de las funcionalidades del Sitio Web.
 Recogida de datos, finalidades, base de legitimación y plazos de conservación:
