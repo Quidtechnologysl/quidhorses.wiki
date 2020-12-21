@@ -74,18 +74,60 @@ TÉRMINOS DE PUBLICACIÓN DE ANUNCIOS
 
    3.4. Quid como encargo de tratamiento por cuenta de los Anunciantes
 
-        a.	Quid es un Marketplace, por lo que se configura como encargado del tratamiento respecto a los Usuarios Anunciantes, ya que, sirve como plataforma desde la que pueden comercializar sus servicios o productos, siendo los Anunciantes responsables de tratamiento de los datos de los Particulares que contratan sus servicios o compren sus productos. 
-	En la ejecución de la relación contractual entre Quid y los Anunciantes que publiquen anuncios, Quid tratará datos personales por cuenta de aquellos (como responsables), respecto de cuyo tratamiento Quid tendrá la consideración de encargado a los efectos de la normativa aplicable. 
-b.	Quid tratará los datos a que se refiere este apartado conforme al objeto y finalidad de la relación y siempre bajo las instrucciones que el Responsable le facilite y en todo caso adoptará medidas de índole organizativa y técnica que acordes al tipo de datos que ha de tratar, a las finalidades y a los riesgos del tratamiento y realizará acciones concretas de privacidad desde el diseño y por defecto sobre aquellos tratamientos que deba realizar.
-	Quid se abstendrá de aplicar o utilizar los datos personales accedidos con fines distintos a los propios de la relación ni los comunicará, ni siquiera para su conservación, a otras personas, a menos que dicha comunicación haya sido previa y expresamente autorizada por el Responsable u obligatoria por Ley. En caso de que Quid emplee los datos para finalidades distintas, será considerado como responsable del tratamiento conforme a lo previsto en la normativa aplicable.
-c.	Quid se compromete a guardar secreto respecto de los datos personales objeto de tratamiento, y a mantener absoluta confidencialidad y reserva sobre cualquier dato que pueda conocer con ocasión del cumplimiento de los servicios prestados, garantizando que extenderá esta obligación a todo el personal de su organización autorizado a acceder a los datos personales objeto del Responsable. Este deber de secreto y confidencialidad subsistirá sin límite temporal alguno.
-d.	La ejecución de la relación requiere la subcontratación de parte de los servicios, y en concreto [DEFINIR]5. Tales servicios serán prestados por [EMPRESA], con domicilio en [DOMICILIO], y provista de NIF [NIF] (en adelante, el subcontratado). El tratamiento de datos realizado por el subcontratado se ajustará, asimismo, a las instrucciones de Quid. En este sentido, Quid ha formalizado un contrato mediante el cual, el subencargado se obliga, a tratar los datos en análogas condiciones a las previstas en esta relación. Las partes acuerdan que el subencargado podrá ser sustituidas en sus obligaciones por otro prestador de servicios, para lo cual será preciso que Quid se lo comunique al Responsable con, al menos, un (1) mes de antelación para que éste dé su conformidad al respecto. El prestador que, en su caso, suceda al subencargado, se subrogará en la posición que ésta ocupa en la presente Estipulación.
-e.	Las Partes no prevén que el resto de subcontrataciones que se efectúen impliquen acceso a los datos personales tratados por el Responsable. No obstante, en caso de que tal acceso resulte necesario para cumplir con el objeto y finalidad de esta labor de intermediación, el Responsable podrá autorizar al Encargado a efectuar tal subcontratación, de conformidad a lo dispuesto en el articulo 28.2 RGPD, mediante autorización previa por escrito o específica. En todo caso, el documento que regule tal relación contendrá la prestación de garantías suficientes de aplicación de medidas técnicas y organizativas apropiadas, de manera que el tratamiento sea conforme a la normativa de protección de datos. En todo caso las subcontrataciones que pueda realizar Quid con terceros, incluso aquellas autorizadas por el Responsable, obedecen única y exclusivamente a intereses propios de Quid.
-f.	Una vez concluida la relación contractual existente entre las Partes, los datos de carácter personal deberán ser suprimidos o devueltos al Responsable, a elección de ésta, suprimiendo cuantas copias de los mismos existieran. Lo anterior, salvo que existiera alguna norma de la Unión Europea y/o de alguno de los Estados miembros que le resultare aplicable en virtud de la que se requiriera la conservación de los datos personales. En tal caso, Quid deberá proceder a la devolución de los datos garantizando al Responsable su conservación.
-3,5, Desistimiento de la publicación de anuncios
-Los Usuarios Anunciantes no tienen la consideración de Consumidores y Usuarios al actuar con un propósito relacionado con su actividad comercial, empresarial, oficio o profesión. En caso de que la Empresa tenga excepcionalmente concedida la condición de consumidor y usuario, en virtud de lo dispuesto en el artículo 103 a) de la Ley de Consumidores y Usuarios, no cabe ejercer el derecho de desistimiento cuando la prestación de servicios haya sido completamente ejecutada, entendiendo en este caso que el servicio prestado por el Titular se ejecuta en cuanto se publica el anuncio.
-​ 4. Obligaciones de los Anunciantes 
-Mediante la aceptación de estas Condiciones, los Anunciantes se comprometen a:
+        a.	Quid es un Marketplace, por lo que se configura como encargado del tratamiento respecto a los Usuarios Anunciantes, ya que, sirve 
+                como plataforma desde la que pueden comercializar sus servicios o productos, siendo los Anunciantes responsables de tratamiento de 
+                los datos de los Particulares que contratan sus servicios o compren sus productos. 
+	        En la ejecución de la relación contractual entre Quid y los Anunciantes que publiquen anuncios, Quid tratará datos personales por 
+                cuenta de aquellos (como responsables), respecto de cuyo tratamiento Quid tendrá la consideración de encargado a los efectos de la 
+                normativa aplicable. 
+
+        b.	Quid tratará los datos a que se refiere este apartado conforme al objeto y finalidad de la relación y siempre bajo las 
+                instrucciones que el Responsable le facilite y en todo caso adoptará medidas de índole organizativa y técnica que acordes al tipo 
+                de datos que ha de tratar, a las finalidades y a los riesgos del tratamiento y realizará acciones concretas de privacidad desde el 
+                diseño y por defecto sobre aquellos tratamientos que deba realizar.
+	        Quid se abstendrá de aplicar o utilizar los datos personales accedidos con fines distintos a los propios de la relación ni los 
+                comunicará, ni siquiera para su conservación, a otras personas, a menos que dicha comunicación haya sido previa y expresamente 
+                autorizada por el Responsable u obligatoria por Ley. En caso de que Quid emplee los datos para finalidades distintas, será 
+                considerado como responsable del tratamiento conforme a lo previsto en la normativa aplicable.
+
+        c.	Quid se compromete a guardar secreto respecto de los datos personales objeto de tratamiento, y a mantener absoluta confidencialidad 
+                y reserva sobre cualquier dato que pueda conocer con ocasión del cumplimiento de los servicios prestados, garantizando que 
+                extenderá esta obligación a todo el personal de su organización autorizado a acceder a los datos personales objeto del Responsable. 
+                Este deber de secreto y confidencialidad subsistirá sin límite temporal alguno.
+
+        d.	La ejecución de la relación requiere la subcontratación de parte de los servicios, y en concreto [DEFINIR]5. Tales servicios serán 
+                prestados por [EMPRESA], con domicilio en [DOMICILIO], y provista de NIF [NIF] (en adelante, el subcontratado). El tratamiento de  
+                datos realizado por el subcontratado se ajustará, asimismo, a las instrucciones de Quid. En este sentido, Quid ha formalizado un 
+                contrato mediante el cual, el subencargado se obliga, a tratar los datos en análogas condiciones a las previstas en esta relación. 
+                Las partes acuerdan que el subencargado podrá ser sustituidas en sus obligaciones por otro prestador de servicios, para lo cual 
+                será preciso que Quid se lo comunique al Responsable con, al menos, un (1) mes de antelación para que éste dé su conformidad al 
+                respecto. El prestador que, en su caso, suceda al subencargado, se subrogará en la posición que ésta ocupa en la presente 
+                Estipulación.
+
+        e.	Las Partes no prevén que el resto de subcontrataciones que se efectúen impliquen acceso a los datos personales tratados por el 
+                Responsable. No obstante, en caso de que tal acceso resulte necesario para cumplir con el objeto y finalidad de esta labor de 
+                intermediación, el Responsable podrá autorizar al Encargado a efectuar tal subcontratación, de conformidad a lo dispuesto en el 
+                articulo 28.2 RGPD, mediante autorización previa por escrito o específica. En todo caso, el documento que regule tal relación 
+                contendrá la prestación de garantías suficientes de aplicación de medidas técnicas y organizativas apropiadas, de manera que el 
+                tratamiento sea conforme a la normativa de protección de datos. En todo caso las subcontrataciones que pueda realizar Quid con 
+                terceros, incluso aquellas autorizadas por el Responsable, obedecen única y exclusivamente a intereses propios de Quid.
+
+        f.	Una vez concluida la relación contractual existente entre las Partes, los datos de carácter personal deberán ser suprimidos o 
+                devueltos al Responsable, a elección de ésta, suprimiendo cuantas copias de los mismos existieran. Lo anterior, salvo que existiera 
+                alguna norma de la Unión Europea y/o de alguno de los Estados miembros que le resultare aplicable en virtud de la que se requiriera 
+                la conservación de los datos personales. En tal caso, Quid deberá proceder a la devolución de los datos garantizando al Responsable 
+                su conservación.
+
+    3.5 Desistimiento de la publicación de anuncios
+
+        Los Usuarios Anunciantes no tienen la consideración de Consumidores y Usuarios al actuar con un propósito relacionado con su actividad 
+        comercial, empresarial, oficio o profesión. En caso de que la Empresa tenga excepcionalmente concedida la condición de consumidor y 
+        usuario, en virtud de lo dispuesto en el artículo 103 a) de la Ley de Consumidores y Usuarios, no cabe ejercer el derecho de desistimiento 
+        cuando la prestación de servicios haya sido completamente ejecutada, entendiendo en este caso que el servicio prestado por el Titular se 
+        ejecuta en cuanto se publica el anuncio.
+
+​     4  Obligaciones de los Anunciantes 
+        Mediante la aceptación de estas Condiciones, los Anunciantes se comprometen a:
 a.	Pagar en tiempo y forma las cantidades correspondientes que se hubieran especificado en el proceso de subida de anuncios. La falta de pago eximirá a Quid del cumplimiento de las obligaciones aquí expuestas, y cualesquiera otras que hubiere contraído. 
 b.	Responder de la veracidad y autenticidad de cualesquiera datos que hayan sido facilitados para publicar anuncios.
 c.	Asumir las responsabilidades derivadas de cualquiera de los requisitos exigidos por estas Condiciones para ostentar la condición de Anunciantes.
