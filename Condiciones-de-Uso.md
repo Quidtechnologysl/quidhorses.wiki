@@ -210,40 +210,112 @@ Las presentes Condiciones Particulares de Registro son suscritas, de un lado, po
          tipo de perjuicio o incidencia surgida como consecuencia del alquiler de dichos productos o servicios. 
 
          7.4.2. Política de precios
-Los precios y características del alquiler de los productos o servicios dependerán de lo establecido por el Anunciante en su sección, que serán los mostrados en cada momento en el anuncio y formarán parte de las Condiciones Particulares suscritas entre Anunciantes y Particulares. 
-Todo concepto adicional será indicado en el Marketplace de Quid, de tal manera, que los Particulares tendrán acceso al mismo antes de iniciar el procedimiento de alquiler. Los precios se muestran en Euros. Antes de alquilar cualquiera de los productos seleccionados los precios se mostrarán desglosados según la base imponible y los impuestos aplicables en cada momento. 
-Es posible que Quid incluya promociones y/o códigos de descuentos proporcionados por los Anunciantes. Tales circunstancias aparecerán reflejadas en pantalla, al igual que las eventuales condiciones aplicables en su caso, ya que, dichas promociones o descuentos son fijados por los Anunciantes y cualquier modificación queda sometida a la voluntad de los mismos, sin que Quid intervenga en dichas modificaciones. 
-Quid aceptará el pago realizado por el Particular en el momento del alquiler, y posteriormente, Quid pagará a los Anunciantes. En caso de rechazo o no respuesta del Anunciante, el pago se devolverá al Particular automáticamente. 
-7.4.3. Desistimiento y política de cancelación
-Los términos de cancelación o desistimiento del alquiler de un servicio o producto habrá de atender a lo dispuesto por el Anunciante en su sección mostrado en cada momento en Quid y que formarán parte de las Condiciones Particulares suscritas entre Anunciantes y Particulares. 
-Con carácter general, no cabe cancelar los servicios de alquiler contratados en la plataforma, salvo que así se haya pactado entre el Anunciante y Particular. Dichas cuestiones deberán ser comunicadas al Particular. 
-Del mismo modo, tampoco cabe aplicar el derecho de desistimiento a las contrataciones de alquiler realizadas, salvo que, se reconozca por ley. En caso de ser aplicable, este derecho deberá ejercitarse frente al Anunciante por parte del Particular, sin que Quid sea responsable o deba responder en ningún caso de tal ejercicio. 
-Con carácter general, conforme la Ley General para la Defensa de los Consumidores y Usuarios, cuando el sujeto tenga la consideración de un consumidor o usuario, tendrá un plazo de catorce (14) días a partir de la fecha de recepción de los productos, para ejercer su derecho de retractación sin tener que justificar los motivos ni pagar penalidades a excepción de los gastos de envío. Sin embargo, es posible que por las características de los productos, determinados artículos no reconozcan al Particular tal derecho, siempre y cuando por razones de higiene o protección de salud hayan sido desprecintados tras la entrega. 
-En caso de ser aplicable el derecho de desistimiento este derecho deberá ejercitarse frente a el Anunciante por parte del Particular. No obstante, dichas cuestiones deberán ser comunicadas por el Anunciante al Particular como consumidor y usuario, sin que Quid sea responsable o deba responder en ningún caso de tal ejercicio. 
-Si el Usuario tuviera algún problema derivado de las prestaciones de la plataforma, podrá recurrir al sistema de resolución de litigios en línea de la Unión Europea, accesible desde el siguiente enlace: https://webgate.ec.europa.eu/odr/ 
+         Los precios y características del alquiler de los productos o servicios dependerán de lo establecido por el Anunciante en su sección, que 
+         serán los mostrados en cada momento en el anuncio y formarán parte de las Condiciones Particulares suscritas entre Anunciantes y 
+         Particulares. 
+         Todo concepto adicional será indicado en el Marketplace de Quid, de tal manera, que los Particulares tendrán acceso al mismo antes de 
+         iniciar el procedimiento de alquiler. Los precios se muestran en Euros. Antes de alquilar cualquiera de los productos seleccionados los 
+         precios se mostrarán desglosados según la base imponible y los impuestos aplicables en cada momento. 
+         Es posible que Quid incluya promociones y/o códigos de descuentos proporcionados por los Anunciantes. Tales circunstancias aparecerán 
+         reflejadas en pantalla, al igual que las eventuales condiciones aplicables en su caso, ya que, dichas promociones o descuentos son fijados 
+         por los Anunciantes y cualquier modificación queda sometida a la voluntad de los mismos, sin que Quid intervenga en dichas modificaciones. 
+         Quid aceptará el pago realizado por el Particular en el momento del alquiler, y posteriormente, Quid pagará a los Anunciantes. En caso de 
+         rechazo o no respuesta del Anunciante, el pago se devolverá al Particular automáticamente. 
+
+         7.4.3. Desistimiento y política de cancelación
+         Los términos de cancelación o desistimiento del alquiler de un servicio o producto habrá de atender a lo dispuesto por el Anunciante en su 
+         sección mostrado en cada momento en Quid y que formarán parte de las Condiciones Particulares suscritas entre Anunciantes y Particulares. 
+         Con carácter general, no cabe cancelar los servicios de alquiler contratados en la plataforma, salvo que así se haya pactado entre el 
+         Anunciante y Particular. Dichas cuestiones deberán ser comunicadas al Particular. 
+         Del mismo modo, tampoco cabe aplicar el derecho de desistimiento a las contrataciones de alquiler realizadas, salvo que, se reconozca por 
+         ley. En caso de ser aplicable, este derecho deberá ejercitarse frente al Anunciante por parte del Particular, sin que Quid sea responsable 
+         o deba responder en ningún caso de tal ejercicio. 
+         Con carácter general, conforme la Ley General para la Defensa de los Consumidores y Usuarios, cuando el sujeto tenga la consideración de 
+         un consumidor o usuario, tendrá un plazo de catorce (14) días a partir de la fecha de recepción de los productos, para ejercer su derecho 
+         de retractación sin tener que justificar los motivos ni pagar penalidades a excepción de los gastos de envío. Sin embargo, es posible que 
+         por las características de los productos, determinados artículos no reconozcan al Particular tal derecho, siempre y cuando por razones de 
+         higiene o protección de salud hayan sido desprecintados tras la entrega. 
+         En caso de ser aplicable el derecho de desistimiento este derecho deberá ejercitarse frente a el Anunciante por parte del Particular. No 
+         obstante, dichas cuestiones deberán ser comunicadas por el Anunciante al Particular como consumidor y usuario, sin que Quid sea 
+         responsable o deba responder en ningún caso de tal ejercicio. 
+         Si el Usuario tuviera algún problema derivado de las prestaciones de la plataforma, podrá recurrir al sistema de resolución de litigios en 
+         línea de la Unión Europea, accesible desde el siguiente enlace: https://webgate.ec.europa.eu/odr/ 
+
 8. Exclusión de responsabilidad
-8.1. Quid trabaja para que los servicios y funcionalidades del Marketplace se encuentren siempre disponibles. No obstante, cuando acceda a éste, le será mostrado según la disponibilidad y las limitaciones que concurran en cada momento.
-8.2. A pesar del continuo esfuerzo del Titular por proteger los sistemas y los contenidos incluidos en el Marketplace, a cuyo efecto emplea los estándares de seguridad habituales en Internet, no es posible ofrecer plenas garantías en relación con las intrusiones o pérdidas de información que puedan producirse. Del mismo modo, no puede garantizarse la ausencia de virus o de otros elementos dañinos en el Marketplace o en sitios web de terceros que puedan producir alteraciones en el sistema informático, tanto software como hardware, del Usuario. Por esta razón, el Usuario asume y comprende que existan situaciones que puedan escapar al control de Quid.
-8.3. El Marketplace puede incluir enlaces a páginas o sitios de terceros ajenos al Titular, sobre los cuales no asume ningún tipo de responsabilidad al no aprobar ni revisar sus funciones y contenidos. El Usuario que acceda a cualquier enlace publicado en el Marketplace lo hace bajo su propio riesgo y ventura, sin que el Titular asuma ninguna responsabilidad por ello.
-8.4. De igual manera, el Sitio Web queda eximido de toda responsabilidad derivada de un mal uso del mismo por parte de los los Usuarios, así como por el incumplimiento de las obligaciones o compromisos asumidos en virtud de estas condiciones o cualesquiera otra aplicables.
-8.5. De esta forma, en virtud de lo dispuesto en el artículo 16 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico, Quid no será responsable, en ningún caso, de la información, imágenes, opiniones, alusiones o contenidos de cualquier tipo que se comunique, aloje, transmita, ponga a disposición o exhiba a través del Marketplace. El Titular no realiza manifestaciones ni garantías expresas sobre ningún contenido que provenga de un tercero ajeno a Quid. En particular:
-    a. Quid no será responsable de las publicaciones realizadas por los Anunciantes sobre los productos o servicios publicados por los Anunciantes, ni de su contenido ni de la información facilitada ni de cualquier cuestión relacionada con los procesos de contratación o compra, ya que, Quid es un mero intermediario tecnológico.
-    b. Quid tampoco es responsable de las declaraciones y comentarios de los Usuarios ni podrá ser considerado de ninguna forma responsable editorial de lo vertido por los Usuarios.
-    c. Quid tampoco es responsable de todas las manifestaciones y garantías sobre la idoneidad del Marketplace para un uso especial. Si no estás satisfecho con los servicios de Quid, podrás darte de baja mediante el envío de la correspondiente petición, según el sistema que te ofrezcamos en cada momento para ello.
-8.6. De igual manera, la relación principal de los servicios será entre las partes, por lo que, Quid no estará obligado frente al Usuario Particular más que a facturar por sus propios servicios, no por los ofrecidos y realizados por el Anunciante en cuestión. 
-8.7. Quid no garantiza ni declara que la utilización por parte de los Usuarios no viole derechos de terceros. En tal caso, será único responsable el Usuario.
+
+    8.1. Quid trabaja para que los servicios y funcionalidades del Marketplace se encuentren siempre disponibles. No obstante, cuando acceda a 
+         éste, le será mostrado según la disponibilidad y las limitaciones que concurran en cada momento.
+
+    8.2. A pesar del continuo esfuerzo del Titular por proteger los sistemas y los contenidos incluidos en el Marketplace, a cuyo efecto emplea los 
+         estándares de seguridad habituales en Internet, no es posible ofrecer plenas garantías en relación con las intrusiones o pérdidas de 
+         información que puedan producirse. Del mismo modo, no puede garantizarse la ausencia de virus o de otros elementos dañinos en el  
+         Marketplace o en sitios web de terceros que puedan producir alteraciones en el sistema informático, tanto software como hardware, del 
+         Usuario. Por esta razón, el Usuario asume y comprende que existan situaciones que puedan escapar al control de Quid.
+
+   8.3. El Marketplace puede incluir enlaces a páginas o sitios de terceros ajenos al Titular, sobre los cuales no asume ningún tipo de 
+        responsabilidad al no aprobar ni revisar sus funciones y contenidos. El Usuario que acceda a cualquier enlace publicado en el Marketplace 
+        lo hace bajo su propio riesgo y ventura, sin que el Titular asuma ninguna responsabilidad por ello.
+
+   8.4. De igual manera, el Sitio Web queda eximido de toda responsabilidad derivada de un mal uso del mismo por parte de los los Usuarios, así 
+        como por el incumplimiento de las obligaciones o compromisos asumidos en virtud de estas condiciones o cualesquiera otra aplicables.
+
+   8.5. De esta forma, en virtud de lo dispuesto en el artículo 16 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información 
+        y de Comercio Electrónico, Quid no será responsable, en ningún caso, de la información, imágenes, opiniones, alusiones o contenidos de 
+        cualquier tipo que se comunique, aloje, transmita, ponga a disposición o exhiba a través del Marketplace. El Titular no realiza 
+        manifestaciones ni garantías expresas sobre ningún contenido que provenga de un tercero ajeno a Quid. En particular:
+        a. Quid no será responsable de las publicaciones realizadas por los Anunciantes sobre los productos o servicios publicados por los 
+           Anunciantes, ni de su contenido ni de la información facilitada ni de cualquier cuestión relacionada con los procesos de contratación o 
+           compra, ya que, Quid es un mero intermediario tecnológico.
+        b. Quid tampoco es responsable de las declaraciones y comentarios de los Usuarios ni podrá ser considerado de ninguna forma responsable 
+           editorial de lo vertido por los Usuarios.
+        c. Quid tampoco es responsable de todas las manifestaciones y garantías sobre la idoneidad del Marketplace para un uso especial. Si no 
+           estás satisfecho con los servicios de Quid, podrás darte de baja mediante el envío de la correspondiente petición, según el sistema que 
+           te ofrezcamos en cada momento para ello.
+
+     8.6. De igual manera, la relación principal de los servicios será entre las partes, por lo que, Quid no estará obligado frente al Usuario 
+          Particular más que a facturar por sus propios servicios, no por los ofrecidos y realizados por el Anunciante en cuestión. 
+
+     8.7. Quid no garantiza ni declara que la utilización por parte de los Usuarios no viole derechos de terceros. En tal caso, será único 
+          responsable el Usuario.
+
 9. Derechos de propiedad intelectual e industrial
-9.1. Todos los derechos de propiedad intelectual e industrial sobre el Marketplace y sus contenidos, entre los que se incluye la programación, el diseño, aplicaciones, los gráficos, los códigos, texto o imágenes, las marcas, nombres comerciales, signos distintivos y demás elementos allí presentes pertenecen en exclusiva al Titular, incluida la marca Quid, o cuenta con derechos y/o autorizaciones bastantes para su explotación.
-9.2. Como consecuencia de lo anterior, cualquier reproducción, distribución, comunicación pública (incluida la puesta a disposición), transformación o cualquier otra forma de explotación, ni tan siquiera citando las fuentes, queda prohibida, salvo que se cuente con el consentimiento previo, expreso y por escrito del Titular o del titular en exclusiva de los derechos afectados.
-9.3. Asimismo se informa de que los Usuarios deben ser titulares de los derechos de cualquier contenido que suban a la Plataforma, no siendo en ningún caso Quid responsable de tales acciones y contenido.
-9.4. Si detectas alguna infracción, rogamos nos lo comuniques al correo electrónico indicado en la cabecera, a la mayor brevedad posible.
+
+     9.1. Todos los derechos de propiedad intelectual e industrial sobre el Marketplace y sus contenidos, entre los que se incluye la programación, 
+          el diseño, aplicaciones, los gráficos, los códigos, texto o imágenes, las marcas, nombres comerciales, signos distintivos y demás 
+          elementos allí presentes pertenecen en exclusiva al Titular, incluida la marca Quid, o cuenta con derechos y/o autorizaciones bastantes 
+          para su explotación.
+
+     9.2. Como consecuencia de lo anterior, cualquier reproducción, distribución, comunicación pública (incluida la puesta a disposición), 
+          transformación o cualquier otra forma de explotación, ni tan siquiera citando las fuentes, queda prohibida, salvo que se cuente con el 
+          consentimiento previo, expreso y por escrito del Titular o del titular en exclusiva de los derechos afectados.
+
+     9.3. Asimismo se informa de que los Usuarios deben ser titulares de los derechos de cualquier contenido que suban a la Plataforma, no siendo 
+          en ningún caso Quid responsable de tales acciones y contenido.
+
+     9.4. Si detectas alguna infracción, rogamos nos lo comuniques al correo electrónico indicado en la cabecera, a la mayor brevedad posible.
+
 10. Indemnización
-10.1. El Titular puede sancionar a cualquiera de los Usuarios que incumplan las condiciones que le son aplicables, con la imposibilidad de acceder, temporal o indefinidamente al Marketplace. La duración de la sanción dependerá del tipo de infracción cometida. La restricción de acceso no conllevará en ningún caso derecho a indemnización.
-10.2. Cualquier tipo de daño, perjuicio, pérdida o coste (incluidos honorarios de abogados y/o procuradores) derivado de un incumplimiento por parte del Usuario de estas Condiciones o de cualesquiera otras que resultaren aplicables, en que incurriera Quid deberá ser resarcido por el Usuario que lo originó. Ello abarca cualquier reclamación de terceros derivada de dichos incumplimientos.
+
+   10.1. El Titular puede sancionar a cualquiera de los Usuarios que incumplan las condiciones que le son aplicables, con la imposibilidad de 
+         acceder, temporal o indefinidamente al Marketplace. La duración de la sanción dependerá del tipo de infracción cometida. La restricción de 
+         acceso no conllevará en ningún caso derecho a indemnización.
+
+    10.2. Cualquier tipo de daño, perjuicio, pérdida o coste (incluidos honorarios de abogados y/o procuradores) derivado de un incumplimiento por 
+          parte del Usuario de estas Condiciones o de cualesquiera otras que resultaren aplicables, en que incurriera Quid deberá ser resarcido por 
+           el Usuario que lo originó. Ello abarca cualquier reclamación de terceros derivada de dichos incumplimientos.
+
 11. Modificaciones
-11.1. Las presentes Condiciones pueden ser en cualquier momento modificadas y/o actualizadas sin necesidad de previo aviso. Las modificaciones efectuadas entrarán en vigor a partir de su publicación en el Marketplace, sea cual sea el medio y forma empleado para ello.
-11.2. La modificación solo afectará a los Usuarios que las hubieran aceptado con posterioridad a dicha modificación.
+
+    11.1. Las presentes Condiciones pueden ser en cualquier momento modificadas y/o actualizadas sin necesidad de previo aviso. Las modificaciones 
+          efectuadas entrarán en vigor a partir de su publicación en el Marketplace, sea cual sea el medio y forma empleado para ello.
+
+    11.2. La modificación solo afectará a los Usuarios que las hubieran aceptado con posterioridad a dicha modificación.
+
 12. Otras cuestiones
-12.1. Salvaguarda e interpretación
-Si la Autoridad competente declarara alguna de estas disposiciones como ilegal, inválida o no ejecutable, ello supondrá que la misma deba ser interpretada de la manera más próxima a la intención original de tal disposición. En cualquier caso, tal declaración respecto de alguna o algunas cláusulas no perjudicará la validez de las restantes.
-La no exigencia por parte del Titular del cumplimiento estricto de alguno de los términos de estas Condiciones, no constituye ni podrá interpretarse en ningún caso como una renuncia por su parte a exigirlo en un futuro.
+
+    12.1. Salvaguarda e interpretación
+          Si la Autoridad competente declarara alguna de estas disposiciones como ilegal, inválida o no ejecutable, ello supondrá que la misma deba 
+          ser interpretada de la manera más próxima a la intención original de tal disposición. En cualquier caso, tal declaración respecto de 
+          alguna o algunas cláusulas no perjudicará la validez de las restantes.
+          La no exigencia por parte del Titular del cumplimiento estricto de alguno de los términos de estas Condiciones, no constituye ni podrá 
+          interpretarse en ningún caso como una renuncia por su parte a exigirlo en un futuro.
