@@ -75,68 +75,141 @@ Las presentes Condiciones Particulares de Registro son suscritas, de un lado, po
           correspondientes podrán salir a su destino en el Anunciante.
           Como Usuario Registrado podrás además guardar la información de direcciones de pedidos o facturación, para futuras compras o 
           contrataciones.
-5.3. Obligaciones del Usuario Registrado
-El Usuario Registrado tiene las siguientes obligaciones:
-a.	No registrarse con varias cuentas de Usuario en el Marketplace, ni hacerlo con datos falsos o suplantando la personalidad de terceros. Eres responsable de facilitar tus datos reales.
-b.	No utilizar o intentar servirse de la cuenta de otro Usuario, sin autorización o consentimiento.
-c.	Ser el único responsable de todas las actividades que se realicen desde tu cuenta personal en Quid.
-d.	Cuidar la confidencialidad de tus datos de acceso, ya que serás responsable de cualquier daño que sufra o sufran terceros por incumplir estas Condiciones. También eres responsable de lo que suceda en tu cuenta personal salvo que la seguridad de la misma se haya visto comprometida por causas ajenas. En concreto, deberás:
-i.	Mantener la cuenta actualizada.
-ii.	Almacenar la contraseña escogida de manera confidencial.
-iii.	Ser el único Usuario que utilice la cuenta creada.
-iv.	No comercializar, vender o transferir la cuenta a un tercero.
-e.	Quid se reserva el derecho de verificar el perfil del Usuario, pudiendo eliminar o suspender la cuenta en caso de incumplimiento de los presentes textos legales o cualesquiera otros aplicables.
-5.4. Modificación y cancelación de la cuenta de Usuario
-En cualquier momento, el Usuario Registrado podrá modificar los datos, direcciones de envío o facturación de su cuenta personal o cancelar la cuenta a través del área de usuario.]1
+     5.3. Obligaciones del Usuario Registrado
+          El Usuario Registrado tiene las siguientes obligaciones:
+          a.	No registrarse con varias cuentas de Usuario en el Marketplace, ni hacerlo con datos falsos o suplantando la personalidad de 
+                terceros. Eres responsable de facilitar tus datos reales.
+          b.	No utilizar o intentar servirse de la cuenta de otro Usuario, sin autorización o consentimiento.
+          c.	Ser el único responsable de todas las actividades que se realicen desde tu cuenta personal en Quid.
+          d.	Cuidar la confidencialidad de tus datos de acceso, ya que serás responsable de cualquier daño que sufra o sufran terceros por 
+                incumplir estas Condiciones. También eres responsable de lo que suceda en tu cuenta personal salvo que la seguridad de la misma se 
+                haya visto comprometida por causas ajenas. En concreto, deberás:
+                i.	Mantener la cuenta actualizada.
+                ii.	Almacenar la contraseña escogida de manera confidencial.
+                iii.	Ser el único Usuario que utilice la cuenta creada.
+                iv.	No comercializar, vender o transferir la cuenta a un tercero.
+         e.	Quid se reserva el derecho de verificar el perfil del Usuario, pudiendo eliminar o suspender la cuenta en caso de incumplimiento de 
+                los presentes textos legales o cualesquiera otros aplicables.
+     5.4. Modificación y cancelación de la cuenta de Usuario
+          En cualquier momento, el Usuario Registrado podrá modificar los datos, direcciones de envío o facturación de su cuenta personal o 
+          cancelar la cuenta a través del área de usuario.]1
+
 6. Condiciones Particulares de Contratación de Servicios y Compra de Productos 
-6.1. Quid como Marketplace 
-Quid es un Marketplace, no vende ni comercializa ningún servicio o producto ofrecido en la plataforma. Únicamente es un intermediario tecnológico que pone a disposición de los Anunciantes un canal por el que puedan ofrecer sus servicios y productos para que los Particulares puedan contratarlos o comprarlos. 
-El registro en Quid permite al Anunciante, tras un proceso especial y la aceptación de unos términos legales especiales, publicar anuncios de sus servicios y/o productos. Además, el Particular podrá contratar a los Anunciantes los servicios y/o productos ofrecidos por éstos.
-6.2. Identificación de las partes de la contratación y/o compra por parte de Usuarios.
-A los efectos de estas Condiciones Particulares, se entenderán como las partes:
-a.	Quid (o el Markteplace, indistintamente) como intermediario tecnológico en la relación contractual entre el Anunciante y el Particular (ambos, Usuarios). La relación contractual respecto a bienes o servicios siempre será entre el Anunciante y el Particular.
-b.	El Anunciante entendido como toda persona jurídica o física mayor de edad que se encuentre registrada como Usuario en Quid y complete todos los pasos orientados a la publicación de anuncios de forma libre y voluntaria con el fin de ofrecer sus servicios y/o productos, incluida la aceptación de los Términos de publicación de anuncios. En adelante, toda vez que sean usuarios de la web, serán referidos como “Usuarios” y si desean ofrecer algún producto o servicio se les referirá como “Anunciantes”.
-c.	El Particular entendido como toda persona física que se encuentre registrada como Usuario en Quid y complete todos los pasos orientados a la contratación de los servicios o compra de productos, de forma libre y voluntaria, incluida la aceptación de los Términos ofrecidos por los Anunciantes. En adelante, toda vez que sean usuarios de la web, serán referidos como “Usuarios” y si desean contratar o comprar algún producto se les referirá como “Particulares”.
-6.3. Descripción del proceso de Contratación y/o Compra 
-El proceso de contratación y/o compra para los Particulares puede ser realizado a través del Marketplace una vez que el Particular hubiera seleccionado el servicio a contratar o el producto a comprar. 
-A continuación, el Particular, para contratar y/o comprar algún servicio o producto con el Anunciante deberá: 
-a.	[DEFINIR PROCESO DE CONTRATACIÓN Y COMPRA]
-6.4. Condiciones Particulares establecidas entre Anunciantes y Particulares.
-6.4.1. Generalidades
-Las Condiciones Particulares son los términos que regulan la prestación de servicios y venta de productos por parte de los Anunciantes en favor de los Particulares y son aceptadas en el momento en el que el Particular contrata los servicios o compra los productos del Anunciante. Quid no es responsable ni controla dichas Condiciones ya que son impuestas por los Anunciantes. 
-Son Condiciones Particulares: la duración, fechas, políticas de precios, cancelación y demás condiciones establecidas en el servicio o producto objeto de contratación o compra dispuesto en cada actividad o producto. 
-Quid no es titular ni prestador de los servicios ofrecidos en la plataforma, no revisa las ofertas de servicios o venta de productos subidos a la plataforma y no forma parte de contratación o compra realizada entre Anunciantes y Particulares, en ningún caso, por lo que, no es responsable de ningún tipo de perjuicio o incidencia surgida como consecuencia de la contratación o compra de los servicios o productos ofrecidos en la plataforma. 
-6.4.2. Política de precios
-Los precios y características de los servicios o productos dependerán de lo establecido por el Anunciante en su sección, que serán los mostrados en cada momento en el anuncio y formarán parte de las Condiciones Particulares suscritas entre Anunciantes y Particulares. 
-Todo concepto adicional será indicado en el Marketplace de Quid, de tal manera, que los Particulares tendrán acceso al mismo antes de iniciar el procedimiento de contratación o compra. Los precios se muestran en Euros. Antes de contratar cualquiera de los servicios o productos seleccionados los precios se mostrarán desglosados según la base imponible y los impuestos aplicables en cada momento. 
-Es posible que Quid incluya promociones y/o códigos de descuentos proporcionados por los Anunciantes. Tales circunstancias aparecerán reflejadas en pantalla, al igual que las eventuales condiciones aplicables en su caso, ya que, dichas promociones o descuentos son fijados por los Anunciantes y cualquier modificación queda sometida a la voluntad de los mismos, sin que Quid intervenga en dichas modificaciones. 
-Quid aceptará el pago realizado por el Particular en el momento de la contratación, y posteriormente, Quid pagará a los Anunciantes. En caso de rechazo o no respuesta del Anunciante, el pago se devolverá al Particular automáticamente. 
-6.4.3. Desistimiento y política de cancelación
-Los términos de cancelación de la contratación de un servicio o desistimiento de la compra de un producto habrá de atender a lo dispuesto por el Anunciante en su sección mostrado en cada momento en Quid y que formarán parte de las Condiciones Particulares suscritas entre el Anunciante y Particulares. 
-Con carácter general, no cabe cancelar los servicios contratados en la plataforma, salvo que así se haya pactado entre el Anunciante y Particular. Dichas cuestiones deberán ser comunicadas al Particular. 
-Del mismo modo, tampoco cabe aplicar el derecho de desistimiento a las contrataciones realizadas, salvo que, se reconozca por ley. En caso de ser aplicable, este derecho deberá ejercitarse frente al Anunciante por parte del Particular, sin que Quid sea responsable o deba responder en ningún caso de tal ejercicio. 
-Con carácter general, conforme la Ley General para la Defensa de los Consumidores y Usuarios, cuando el sujeto tenga la consideración de un consumidor o usuario, tendrá un plazo de catorce (14) días a partir de la fecha de recepción de los productos, para ejercer su derecho de retractación sin tener que justificar los motivos ni pagar penalidades a excepción de los gastos de envío. Sin embargo, es posible que por las características de los productos, determinados artículos no reconozcan al Particular tal derecho, siempre y cuando por razones de higiene o protección de salud hayan sido desprecintados tras la entrega. 
-En caso de ser aplicable el derecho de desistimiento este derecho deberá ejercitarse frente a el Anunciante por parte del Particular. No obstante, dichas cuestiones deberán ser comunicadas por el Anunciante al Particular como consumidor y usuario, sin que Quid sea responsable o deba responder en ningún caso de tal ejercicio. 
-Si el Usuario tuviera algún problema derivado de las prestaciones de la plataforma, podrá recurrir al sistema de resolución de litigios en línea de la Unión Europea, accesible desde el siguiente enlace: https://webgate.ec.europa.eu/odr/ 
+
+     6.1. Quid como Marketplace 
+          Quid es un Marketplace, no vende ni comercializa ningún servicio o producto ofrecido en la plataforma. Únicamente es un intermediario 
+          tecnológico que pone a disposición de los Anunciantes un canal por el que puedan ofrecer sus servicios y productos para que los 
+          Particulares puedan contratarlos o comprarlos. 
+          El registro en Quid permite al Anunciante, tras un proceso especial y la aceptación de unos términos legales especiales, publicar 
+          anuncios de sus servicios y/o productos. Además, el Particular podrá contratar a los Anunciantes los servicios y/o productos ofrecidos 
+          por éstos.
+     6.2. Identificación de las partes de la contratación y/o compra por parte de Usuarios.
+          A los efectos de estas Condiciones Particulares, se entenderán como las partes:
+          a.	Quid (o el Markteplace, indistintamente) como intermediario tecnológico en la relación contractual entre el Anunciante y el 
+                Particular (ambos, Usuarios). La relación contractual respecto a bienes o servicios siempre será entre el Anunciante y el 
+                Particular.
+          b.	El Anunciante entendido como toda persona jurídica o física mayor de edad que se encuentre registrada como Usuario en Quid y 
+                complete todos los pasos orientados a la publicación de anuncios de forma libre y voluntaria con el fin de ofrecer sus servicios 
+                y/o productos, incluida la aceptación de los Términos de publicación de anuncios. En adelante, toda vez que sean usuarios de la 
+                web, serán referidos como “Usuarios” y si desean ofrecer algún producto o servicio se les referirá como “Anunciantes”.
+          c.	El Particular entendido como toda persona física que se encuentre registrada como Usuario en Quid y complete todos los pasos 
+                orientados a la contratación de los servicios o compra de productos, de forma libre y voluntaria, incluida la aceptación de los 
+                Términos ofrecidos por los Anunciantes. En adelante, toda vez que sean usuarios de la web, serán referidos como “Usuarios” y si 
+                desean contratar o comprar algún producto se les referirá como “Particulares”.
+
+     6.3. Descripción del proceso de Contratación y/o Compra 
+          El proceso de contratación y/o compra para los Particulares puede ser realizado a través del Marketplace una vez que el Particular 
+          hubiera seleccionado el servicio a contratar o el producto a comprar. 
+          A continuación, el Particular, para contratar y/o comprar algún servicio o producto con el Anunciante deberá: 
+          a.	[****DEFINIR PROCESO DE CONTRATACIÓN Y COMPRA**]**
+
+    6.4. Condiciones Particulares establecidas entre Anunciantes y Particulares.
+          6.4.1. Generalidades
+          Las Condiciones Particulares son los términos que regulan la prestación de servicios y venta de productos por parte de los Anunciantes en 
+          favor de los Particulares y son aceptadas en el momento en el que el Particular contrata los servicios o compra los productos del 
+          Anunciante. Quid no es responsable ni controla dichas Condiciones ya que son impuestas por los Anunciantes. 
+          Son Condiciones Particulares: la duración, fechas, políticas de precios, cancelación y demás condiciones establecidas en el servicio o 
+          producto objeto de contratación o compra dispuesto en cada actividad o producto. 
+          Quid no es titular ni prestador de los servicios ofrecidos en la plataforma, no revisa las ofertas de servicios o venta de productos 
+          subidos a la plataforma y no forma parte de contratación o compra realizada entre Anunciantes y Particulares, en ningún caso, por lo que, 
+          no es responsable de ningún tipo de perjuicio o incidencia surgida como consecuencia de la contratación o compra de los servicios o 
+          productos ofrecidos en la plataforma. 
+
+          6.4.2. Política de precios
+          Los precios y características de los servicios o productos dependerán de lo establecido por el Anunciante en su sección, que s 
+          serán los mostrados en cada momento en el anuncio y formarán parte de las Condiciones Particulares suscritas entre Anunciantes y 
+          Particulares. 
+          Todo concepto adicional será indicado en el Marketplace de Quid, de tal manera, que los Particulares tendrán acceso al mismo antes de 
+          iniciar el procedimiento de contratación o compra. Los precios se muestran en Euros. Antes de contratar cualquiera de los servicios o 
+          productos seleccionados los precios se mostrarán desglosados según la base imponible y los impuestos aplicables en cada momento. 
+          Es posible que Quid incluya promociones y/o códigos de descuentos proporcionados por los Anunciantes. Tales circunstancias aparecerán 
+          reflejadas en pantalla, al igual que las eventuales condiciones aplicables en su caso, ya que, dichas promociones o descuentos son 
+          fijados por los Anunciantes y cualquier modificación queda sometida a la voluntad de los mismos, sin que Quid intervenga en dichas 
+          modificaciones. 
+          Quid aceptará el pago realizado por el Particular en el momento de la contratación, y posteriormente, Quid pagará a los Anunciantes. En 
+          caso de rechazo o no respuesta del Anunciante, el pago se devolverá al Particular automáticamente. 
+
+          6.4.3. Desistimiento y política de cancelación
+          Los términos de cancelación de la contratación de un servicio o desistimiento de la compra de un producto habrá de atender a lo dispuesto 
+          por el Anunciante en su sección mostrado en cada momento en Quid y que formarán parte de las Condiciones Particulares suscritas entre el 
+          Anunciante y Particulares. 
+          Con carácter general, no cabe cancelar los servicios contratados en la plataforma, salvo que así se haya pactado entre el Anunciante y 
+          Particular. Dichas cuestiones deberán ser comunicadas al Particular. 
+          Del mismo modo, tampoco cabe aplicar el derecho de desistimiento a las contrataciones realizadas, salvo que, se reconozca por ley. En 
+          caso de ser aplicable, este derecho deberá ejercitarse frente al Anunciante por parte del Particular, sin que Quid sea responsable o deba 
+          responder en ningún caso de tal ejercicio. 
+          Con carácter general, conforme la Ley General para la Defensa de los Consumidores y Usuarios, cuando el sujeto tenga la consideración de 
+          un consumidor o usuario, tendrá un plazo de catorce (14) días a partir de la fecha de recepción de los productos, para ejercer su derecho 
+          de retractación sin tener que justificar los motivos ni pagar penalidades a excepción de los gastos de envío. Sin embargo, es posible que 
+          por las características de los productos, determinados artículos no reconozcan al Particular tal derecho, siempre y cuando por razones de 
+          higiene o protección de salud hayan sido desprecintados tras la entrega. 
+          En caso de ser aplicable el derecho de desistimiento este derecho deberá ejercitarse frente a el Anunciante por parte del Particular. No 
+          obstante, dichas cuestiones deberán ser comunicadas por el Anunciante al Particular como consumidor y usuario, sin que Quid sea 
+          responsable o deba responder en ningún caso de tal ejercicio. 
+          Si el Usuario tuviera algún problema derivado de las prestaciones de la plataforma, podrá recurrir al sistema de resolución de litigios 
+          en línea de la Unión Europea, accesible desde el siguiente enlace: https://webgate.ec.europa.eu/odr/ 
+
 7. Condiciones Particulares de Alquiler 
-7.1. Quid como Marketplace 
-Quid es un Marketplace, no vende ni comercializa ningún producto ofrecido en la plataforma. Únicamente es un intermediario tecnológico que pone a disposición de los Anunciantes un canal por el que puedan ofrecer sus productos para que los Particulares puedan alquilarlos. 
-El registro en Quid permite al Anunciante, tras un proceso especial y la aceptación de unos términos legales especiales, publicar anuncios de sus productos o servicios. Además, el Particular podrá alquilar a los Anunciantes los productos o servicios ofrecidos por éstos. También se podrá, como Usuario Particular Registrado, guardar la información de los productos o servicios alquilados para futuros arrendamientos. 
-7.2. Identificación de las partes del alquiler por parte de Usuarios.
-A los efectos de estas Condiciones Particulares, se entenderán como las partes:
-a.	Quid (o el Markteplace, indistintamente) como intermediario tecnológico en la relación contractual entre el Anunciante y el Particular (ambos, Usuarios). La relación contractual respecto al alquiler de bienes o servicios siempre será entre el Anunciante y el Particular.
-b.	El Anunciante entendido como toda persona jurídica o física mayor de edad que se encuentre registrada como Usuario en Quid y complete todos los pasos orientados a la publicación de anuncios de forma libre y voluntaria con el fin de alquilar sus productos o servicios, incluida la aceptación de los Términos de publicación de anuncios. En adelante, toda vez que sean usuarios de la web, serán referidos como “Usuarios” y si desean ofrecer algún producto o servicio en alquiler se les referirá como “Anunciantes”.
-c.	El Particular o Particular entendido como toda persona física que se encuentre registrada como Usuario en Quid y complete todos los pasos orientados al alquiler de los servicios o productos, de forma libre y voluntaria, incluida la aceptación de los Términos ofrecidos por los Anunciantes. En adelante, toda vez que sean usuarios de la web, serán referidos como “Usuarios” y si desean comprar algún producto se les referirá como “Particulares”.
-7.3. Descripción del proceso de Alquiler
-El proceso de alquiler para los Particulares puede ser realizado a través del Marketplace una vez que el Particular hubiera seleccionado el producto o servicio a alquilar.
-A continuación, el Particular, para alquilar con el Anunciante deberá: 
-a.	[DEFINIR PROCESO DE ALQUILER]
-7.4. Condiciones Particulares establecidas entre Anunciantes y Particulares.
-7.4.1. Generalidades
-Las Condiciones Particulares son los términos que regulan el alquiler de los productos o servicios por parte de las Anunciantes en favor de los Particulares y son aceptadas en el momento en el que el Particular alquila los productos o servicios del Anunciante. Quid no es responsable ni controla dichas Condiciones ya que son impuestas por los Anunciantes. 
-Son Condiciones Particulares: las características, desistimiento y demás condiciones establecidas en el alquiler del producto o servicio en cuestión. 
-Quid no es titular ni prestador de los servicios ofrecidos en la plataforma, no revisa las ofertas de productos subidos a la plataforma y no forma parte del alquiler realizado entre Anunciante y Particulares, en ningún caso, por lo que, no es responsable de ningún tipo de perjuicio o incidencia surgida como consecuencia del alquiler de dichos productos o servicios. 
-7.4.2. Política de precios
+
+     7.1. Quid como Marketplace 
+          Quid es un Marketplace, no vende ni comercializa ningún producto ofrecido en la plataforma. Únicamente es un intermediario tecnológico 
+          que pone a disposición de los Anunciantes un canal por el que puedan ofrecer sus productos para que los Particulares puedan alquilarlos. 
+          El registro en Quid permite al Anunciante, tras un proceso especial y la aceptación de unos términos legales especiales, publicar 
+          anuncios de sus productos o servicios. Además, el Particular podrá alquilar a los Anunciantes los productos o servicios ofrecidos por 
+          éstos. También se podrá, como Usuario Particular Registrado, guardar la información de los productos o servicios alquilados para futuros 
+          arrendamientos. 
+
+     7.2. Identificación de las partes del alquiler por parte de Usuarios.
+          A los efectos de estas Condiciones Particulares, se entenderán como las partes:
+
+          a.	Quid (o el Markteplace, indistintamente) como intermediario tecnológico en la relación contractual entre el Anunciante y el 
+                Particular (ambos, Usuarios). La relación contractual respecto al alquiler de bienes o servicios siempre será entre el Anunciante y 
+                el Particular.
+          b.	El Anunciante entendido como toda persona jurídica o física mayor de edad que se encuentre registrada como Usuario en Quid y 
+                complete todos los pasos orientados a la publicación de anuncios de forma libre y voluntaria con el fin de alquilar sus productos o 
+                servicios, incluida la aceptación de los Términos de publicación de anuncios. En adelante, toda vez que sean usuarios de la web, 
+                serán referidos como “Usuarios” y si desean ofrecer algún producto o servicio en alquiler se les referirá como “Anunciantes”.
+          c.	El Particular o Particular entendido como toda persona física que se encuentre registrada como Usuario en Quid y complete todos los 
+                pasos orientados al alquiler de los servicios o productos, de forma libre y voluntaria, incluida la aceptación de los Términos 
+                ofrecidos por los Anunciantes. En adelante, toda vez que sean usuarios de la web, serán referidos como “Usuarios” y si desean 
+                comprar algún producto se les referirá como “Particulares”.
+     7.3. Descripción del proceso de Alquiler
+          El proceso de alquiler para los Particulares puede ser realizado a través del Marketplace una vez que el Particular hubiera seleccionado 
+          el producto o servicio a alquilar.
+          A continuación, el Particular, para alquilar con el Anunciante deberá: 
+          a.	[DEFINIR PROCESO DE ALQUILER]
+    7.4. Condiciones Particulares establecidas entre Anunciantes y Particulares.
+
+         7.4.1. Generalidades
+         Las Condiciones Particulares son los términos que regulan el alquiler de los productos o servicios por parte de las Anunciantes en favor 
+         de los Particulares y son aceptadas en el momento en el que el Particular alquila los productos o servicios del Anunciante. Quid no es 
+         responsable ni controla dichas Condiciones ya que son impuestas por los Anunciantes. 
+         Son Condiciones Particulares: las características, desistimiento y demás condiciones establecidas en el alquiler del producto o servicio 
+         en cuestión. 
+         Quid Tecchnology SL parte del alquiler realizado entre Anunciante y Particulares, en ningún caso, por lo que, no es responsable de ningún 
+         tipo de perjuicio o incidencia surgida como consecuencia del alquiler de dichos productos o servicios. 
+
+         7.4.2. Política de precios
 Los precios y características del alquiler de los productos o servicios dependerán de lo establecido por el Anunciante en su sección, que serán los mostrados en cada momento en el anuncio y formarán parte de las Condiciones Particulares suscritas entre Anunciantes y Particulares. 
 Todo concepto adicional será indicado en el Marketplace de Quid, de tal manera, que los Particulares tendrán acceso al mismo antes de iniciar el procedimiento de alquiler. Los precios se muestran en Euros. Antes de alquilar cualquiera de los productos seleccionados los precios se mostrarán desglosados según la base imponible y los impuestos aplicables en cada momento. 
 Es posible que Quid incluya promociones y/o códigos de descuentos proporcionados por los Anunciantes. Tales circunstancias aparecerán reflejadas en pantalla, al igual que las eventuales condiciones aplicables en su caso, ya que, dichas promociones o descuentos son fijados por los Anunciantes y cualquier modificación queda sometida a la voluntad de los mismos, sin que Quid intervenga en dichas modificaciones. 
