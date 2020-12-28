@@ -9,7 +9,7 @@ Nuestra mayor fuente de valor reside en la intermediación en las operaciones ec
 
 Desde el equipo somos conscientes que la cosa más difícil del mundo no es que las personas acepten ideas nuevas, sino hacer olvidar las viejas y en un mundo tan tradicional como el ecuestre, no va a ser sencillo que admitan el cambio, pero si este viene precedido por algo mejor que lo que ya había, estamos seguros de que se terminará acogiendo la revolución que viene con Quid Horses. 
 
-(foto)
+![iñigo](https://quidhorses.com/beta/fotos/i%C3%B1igo.jpg)
 
 Iñigo Susaeta, licenciado en Derecho por la Universad de Deusto Bilbao.  
 
